@@ -17,12 +17,23 @@
 - `<id>.png` — 商店缩略图，512×512 方形头像
 - `<id>_chibi.png` — Q 版全身小人，透明背景，供家园系统导入小角色
 
-### 分类（按性格）
+### 分类（按性格 / 主题）
 
-分类维度统一为**性格**，便于 App 按人格气质筛选，而非按作品来源：
+分类维度统一为**性格**，便于 App 按人格气质筛选，而非按作品来源；
+AI 产品拟人化角色单独归入 **AI拟人化** 一类。
 
 | 分类 | 角色 | 作品 |
 | --- | --- | --- |
+| **AI拟人化** | 小肥鱼 | DeepSeek 拟人（原创样例） |
+| **AI拟人化** | Claude娘 | Anthropic Claude 拟人（CrossPet） |
+| **AI拟人化** | GPT娘 | OpenAI GPT 拟人（CrossPet） |
+| **AI拟人化** | DeepSeek娘 | DeepSeek 拟人（CrossPet） |
+| **AI拟人化** | Gemini娘 | Google Gemini 拟人（CrossPet） |
+| **AI拟人化** | GLM娘 | 智谱 GLM 拟人（CrossPet） |
+| **AI拟人化** | 豆包娘 | 字节跳动豆包 拟人（CrossPet） |
+| **AI拟人化** | Kimi娘 | 月之暗面 Kimi 拟人（CrossPet） |
+| **AI拟人化** | 千问娘 | 阿里通义千问 拟人（CrossPet） |
+| **AI拟人化** | Grok娘 | xAI Grok 拟人（CrossPet） |
 | 强势掌控 | 李泽言 | 恋与制作人 |
 | 温文深沉 | 许墨 | 恋与制作人 |
 | 寡言守护 | 白起 | 恋与制作人 |
@@ -38,7 +49,6 @@
 | 傲娇毒舌 | 齐司礼 | 光与夜之恋 |
 | 张扬傲娇 | 查理苏 | 光与夜之恋 |
 | 温柔青梅 | 夏鸣星 | 光与夜之恋 |
-| 陪伴 | 小肥鱼 | 原创样例 |
 
 ### 字段说明
 
@@ -89,4 +99,34 @@
 - 《恋与制作人》《恋与深空》角色及相关美术资源著作权归**芜湖叠纸网络科技有限公司**所有
 - 《光与夜之恋》角色及相关美术资源著作权归**深圳市腾讯计算机系统有限公司**所有
 
-若你是版权方并希望移除相关内容，请提 issue，我们会在收到通知后立即下线。
+### AI 拟人化角色（CrossPet）
+
+`AI拟人化` 分类下的九位 AI 娘，其**角色立绘与角色设定**来自开源项目
+**[CrossPet](https://github.com/lokicorvus/crosspet)**，采用
+**[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans)**
+（署名 · 非商业性使用 · 相同方式共享）授权。使用这些素材须遵守：
+
+- **署名**：注明 CrossPet 及下列原作者
+- **非商业性使用**：不得用于商业目的
+- **相同方式共享**：基于这些素材的衍生作品也须以 CC BY-NC-SA 4.0 发布
+
+**原作者与来源**
+
+| 角色 | 设定来源 |
+| --- | --- |
+| DeepSeek娘 | 原型「溟月」：上善无形（CC BY-NC-SA 4.0）；深蓝女仆鲸鱼娘：B 站 ZipZipPipe |
+| GPT娘 | 「御姐白龙」：B 站 ZipZipPipe |
+| GLM娘 | 黑狐狸女仆：B 站 ZipZipPipe（「心机涨价狐」性格为 CrossPet 二创） |
+| 千问娘 | 国风千金：B 站 ZipZipPipe（「温柔大方的千金」性格为 CrossPet 二创） |
+| Kimi娘 | 月亮音乐小女仆：B 站 ZipZipPipe（「拉小提琴的音乐少女」性格为 CrossPet 二创） |
+| 豆包娘 | 抱头套的豆包娘：B 站 ZipZipPipe（「嘴甜认错快的生活小帮手」性格为 CrossPet 二创） |
+| Grok娘 | 哥特小恶魔女王：B 站 ZipZipPipe（「爱查证、爱抬杠的小恶魔」性格为 CrossPet 二创） |
+| Gemini娘 | 社区流行的 Gemini 娘设定（猫耳、异色瞳、四芒星发饰） |
+| Claude娘 | 社区流行的 Claude 娘设定（铜橙色长发、橙花发饰、书） |
+
+「Claude」「GPT」「ChatGPT」「DeepSeek」「Gemini」「GLM」「Qwen」「千问」
+「Grok」「xAI」「Kimi」「月之暗面」「豆包」「字节跳动」是各自公司的商标。
+本仓库为非官方同人项目，与 Anthropic、OpenAI、DeepSeek、Google、智谱、
+字节跳动、月之暗面、阿里巴巴、xAI 无关。
+
+若你是版权方或原作者并希望移除相关内容，请提 issue，我们会在收到通知后立即下线。
