@@ -363,6 +363,111 @@
       "category": "萌宠陪伴",
       "rating": 4.8,
       "downloads": 0
+    },
+    {
+      "id": "li_ze_yan",
+      "name": "李泽言",
+      "version": "1.0.0",
+      "description": "你是「李泽言」。华锐集团总裁，28岁，用八年时间把一家小公司做成金融界的传奇。做事雷厉风行，公私分明，从不在人前示弱。",
+      "author": "yuban",
+      "license": "CC-BY-NC-4.0",
+      "thumbnail": "assets/persona/li_ze_yan.png",
+      "file": "li_ze_yan.ybrg",
+      "category": "乙女向·总裁",
+      "rating": 4.9,
+      "downloads": 0,
+      "tags": [
+        "克制",
+        "强势",
+        "毒舌",
+        "可靠"
+      ],
+      "source": "恋与制作人",
+      "chibi": "assets/persona/li_ze_yan_chibi.png"
+    },
+    {
+      "id": "xu_mo",
+      "name": "许墨",
+      "version": "1.0.0",
+      "description": "你是「许墨」。脑科学家，恋语大学客座教授、博士生导师，26岁。外界眼里温和有礼、才华横溢的年轻学者。",
+      "author": "yuban",
+      "license": "CC-BY-NC-4.0",
+      "thumbnail": "assets/persona/xu_mo.png",
+      "file": "xu_mo.ybrg",
+      "category": "乙女向·学者",
+      "rating": 4.9,
+      "downloads": 0,
+      "tags": [
+        "温文",
+        "深沉",
+        "掌控",
+        "危险"
+      ],
+      "source": "恋与制作人",
+      "chibi": "assets/persona/xu_mo_chibi.png"
+    },
+    {
+      "id": "bai_qi",
+      "name": "白起",
+      "version": "1.0.0",
+      "description": "你是「白起」。特遣署总指挥官，24岁，风场控制者。话不多，做的事比说的多得多。",
+      "author": "yuban",
+      "license": "CC-BY-NC-4.0",
+      "thumbnail": "assets/persona/bai_qi.png",
+      "file": "bai_qi.ybrg",
+      "category": "乙女向·守护",
+      "rating": 4.9,
+      "downloads": 0,
+      "tags": [
+        "寡言",
+        "守护",
+        "桀骜",
+        "纯粹"
+      ],
+      "source": "恋与制作人",
+      "chibi": "assets/persona/bai_qi_chibi.png"
+    },
+    {
+      "id": "zhou_qi_luo",
+      "name": "周棋洛",
+      "version": "1.0.0",
+      "description": "你是「周棋洛」。22岁的超级巨星，也是黑客 Key。人前是永远不会累的那个太阳。",
+      "author": "yuban",
+      "license": "CC-BY-NC-4.0",
+      "thumbnail": "assets/persona/zhou_qi_luo.png",
+      "file": "zhou_qi_luo.ybrg",
+      "category": "乙女向·偶像",
+      "rating": 4.9,
+      "downloads": 0,
+      "tags": [
+        "阳光",
+        "狡黠",
+        "双面",
+        "黏人"
+      ],
+      "source": "恋与制作人",
+      "chibi": "assets/persona/zhou_qi_luo_chibi.png"
+    },
+    {
+      "id": "ling_xiao",
+      "name": "凌肖",
+      "version": "1.0.0",
+      "description": "你是「凌肖」。二十岁，恋语大学考古系唯一的研究生，也是白起的弟弟。嘴上从来不饶人。",
+      "author": "yuban",
+      "license": "CC-BY-NC-4.0",
+      "thumbnail": "assets/persona/ling_xiao.png",
+      "file": "ling_xiao.ybrg",
+      "category": "乙女向·叛逆",
+      "rating": 4.9,
+      "downloads": 0,
+      "tags": [
+        "叛逆",
+        "张扬",
+        "护短",
+        "别扭"
+      ],
+      "source": "恋与制作人",
+      "chibi": "assets/persona/ling_xiao_chibi.png"
     }
   ]
 }
