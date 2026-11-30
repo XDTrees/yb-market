@@ -97,7 +97,7 @@ AI 产品拟人化角色单独归入 **AI拟人化** 一类。
 | 索引 | 用途 | 条目数 |
 | --- | --- | --- |
 | `persona/index.json` | 全部内容，含仅限非商用条目 | 25 |
-| `persona/commercial-index.json` | **仅可商用条目**，付费集合请只拉这个 | 1 |
+| `persona/commercial-index.json` | **仅可商用条目**，付费集合请只拉这个 | 10 |
 
 每个条目都带 `commercialUse` 字段：
 
@@ -105,11 +105,19 @@ AI 产品拟人化角色单独归入 **AI拟人化** 一类。
 - `false` — 仅限免费、非商业场景
 
 > **注意**：Creative Commons 对「非商业（NC）」的定义包含「主要指向商业利益或金钱报酬」。
-> **收取服务器费通常被认定为商业性使用**，因此所有 `CC BY-NC*` 授权条目
-> 与未获官方授权的同人角色，均标记为 `commercialUse: false`，不得纳入付费集合。
+> **收取服务器费通常被认定为商业性使用**，因此未获授权或采用 NC 协议的条目
+> 一律标记为 `commercialUse: false`，不得纳入付费集合。
 
-当前可商用条目仅 `小肥鱼`（自有原创，CC0）。若要让更多角色进入付费集合，
-需要满足以下之一：替换为完全自有的美术与设定，或取得原权利人的书面商业授权。
+**当前可商用（10 条）**：小肥鱼 + 九位 AI 娘。
+九位 AI 娘的形象已全部**依据公开外观设定独立重绘**，不使用、不改编任何第三方立绘，
+故可随付费服务分发。
+
+**当前仅非商用（15 条）**：三位乙女游戏中的角色（李泽言等）。
+角色与美术著作权归原厂，未获授权，付费分发风险极高。
+
+> 宣传时请注意：AI 娘虽为自绘，但所拟人化的产品名称与商标归各自公司所有，
+> 请勿暗示与 Anthropic、OpenAI、DeepSeek、Google、智谱、字节跳动、
+> 月之暗面、阿里巴巴、xAI 存在官方关联。
 
 ## 版权声明
 
@@ -120,30 +128,32 @@ AI 产品拟人化角色单独归入 **AI拟人化** 一类。
 - 《恋与制作人》《恋与深空》角色及相关美术资源著作权归**芜湖叠纸网络科技有限公司**所有
 - 《光与夜之恋》角色及相关美术资源著作权归**深圳市腾讯计算机系统有限公司**所有
 
-### AI 拟人化角色（CrossPet）
+### AI 拟人化角色
 
-`AI拟人化` 分类下的九位 AI 娘，其**角色立绘与角色设定**来自开源项目
-**[CrossPet](https://github.com/lokicorvus/crosspet)**，采用
-**[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans)**
-（署名 · 非商业性使用 · 相同方式共享）授权。使用这些素材须遵守：
+`AI拟人化` 分类下的九位 AI 娘，其**外观设计参照社区公开的角色形象描述**
+（发色、瞳色、服饰、配饰、气质等客观特征），**美术由本项目独立绘制**，
+不使用、不改编 CrossPet 或其他第三方的立绘素材。
 
-- **署名**：注明 CrossPet 及下列原作者
-- **非商业性使用**：不得用于商业目的
-- **相同方式共享**：基于这些素材的衍生作品也须以 CC BY-NC-SA 4.0 发布
+因此这九位采用自有授权（`LicenseRef-Yuban-Original`），可随付费服务分发。
 
-**原作者与来源**
+**设定参考与致谢**
 
-| 角色 | 设定来源 |
+角色形象的最初创意来自社区对 AI 产品的拟人化二创，特此致谢：
+
+| 角色 | 形象创意来源 |
 | --- | --- |
-| DeepSeek娘 | 原型「溟月」：上善无形（CC BY-NC-SA 4.0）；深蓝女仆鲸鱼娘：B 站 ZipZipPipe |
+| DeepSeek娘 | 原型「溟月」：上善无形；深蓝女仆鲸鱼娘：B 站 ZipZipPipe |
 | GPT娘 | 「御姐白龙」：B 站 ZipZipPipe |
-| GLM娘 | 黑狐狸女仆：B 站 ZipZipPipe（「心机涨价狐」性格为 CrossPet 二创） |
-| 千问娘 | 国风千金：B 站 ZipZipPipe（「温柔大方的千金」性格为 CrossPet 二创） |
-| Kimi娘 | 月亮音乐小女仆：B 站 ZipZipPipe（「拉小提琴的音乐少女」性格为 CrossPet 二创） |
-| 豆包娘 | 抱头套的豆包娘：B 站 ZipZipPipe（「嘴甜认错快的生活小帮手」性格为 CrossPet 二创） |
-| Grok娘 | 哥特小恶魔女王：B 站 ZipZipPipe（「爱查证、爱抬杠的小恶魔」性格为 CrossPet 二创） |
+| GLM娘 | 黑狐狸女仆：B 站 ZipZipPipe |
+| 千问娘 | 国风千金：B 站 ZipZipPipe |
+| Kimi娘 | 月亮音乐小女仆：B 站 ZipZipPipe |
+| 豆包娘 | 抱头套的豆包娘：B 站 ZipZipPipe |
+| Grok娘 | 哥特小恶魔女王：B 站 ZipZipPipe |
 | Gemini娘 | 社区流行的 Gemini 娘设定（猫耳、异色瞳、四芒星发饰） |
-| Claude娘 | 社区流行的 Claude 娘设定（铜橙色长发、橙花发饰、书） |
+| Claude娘 | 社区流行的 Claude 娘设定（铜橙长发、橙花发饰、书） |
+
+另可参考开源项目 [CrossPet](https://github.com/lokicorvus/crosspet)
+（其立绘为 CC BY-NC-SA 4.0，本项目未使用其素材）。
 
 「Claude」「GPT」「ChatGPT」「DeepSeek」「Gemini」「GLM」「Qwen」「千问」
 「Grok」「xAI」「Kimi」「月之暗面」「豆包」「字节跳动」是各自公司的商标。

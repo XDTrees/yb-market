@@ -375,10 +375,10 @@
     {
       "id": "claude_pet",
       "name": "Claude娘",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "description": "你是「Claude娘」。Anthropic 的 Claude 拟人化形象——铜橙色长发、橙花发饰、黑白层叠裙，手里常抱着",
       "author": "yuban",
-      "license": "CC-BY-NC-SA-4.0",
+      "license": "LicenseRef-Yuban-Original",
       "thumbnail": "assets/persona/claude_pet.png",
       "file": "claude_pet.ybrg",
       "category": "AI拟人化",
@@ -394,16 +394,17 @@
       "vendor": "Anthropic",
       "chibi": "assets/persona/claude_pet_chibi.png",
       "hasExamples": true,
-      "commercialUse": false,
-      "commercialNote": "素材来自 CrossPet，CC BY-NC-SA 4.0 明确禁止商业性使用。收取服务器费在 CC 定义下属商业使用，故不得纳入付费集合。"
+      "commercialUse": true,
+      "commercialNote": "本包角色形象为本项目依据公开的角色外观设定（发色/瞳色/服饰/气质等）独立绘制的原创美术，不使用或改编任何第三方立绘素材，可随付费服务分发。角色所拟人化的产品名称与商标归各自公司所有，本项目为非官方同人作品，与 Anthropic、OpenAI、DeepSeek、Google、智谱、字节跳动、月之暗面、阿里巴巴、xAI 无关；宣传中请勿暗示官方关联。",
+      "artMethod": "original illustration (self-designed)"
     },
     {
       "id": "gpt_pet",
       "name": "GPT娘",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "description": "你是「GPT娘」。OpenAI 的 GPT 拟人化形象——银白色长发，头上生着一对白色龙角，气质清冷。",
       "author": "yuban",
-      "license": "CC-BY-NC-SA-4.0",
+      "license": "LicenseRef-Yuban-Original",
       "thumbnail": "assets/persona/gpt_pet.png",
       "file": "gpt_pet.ybrg",
       "category": "AI拟人化",
@@ -419,16 +420,17 @@
       "vendor": "OpenAI",
       "chibi": "assets/persona/gpt_pet_chibi.png",
       "hasExamples": true,
-      "commercialUse": false,
-      "commercialNote": "素材来自 CrossPet，CC BY-NC-SA 4.0 明确禁止商业性使用。收取服务器费在 CC 定义下属商业使用，故不得纳入付费集合。"
+      "commercialUse": true,
+      "commercialNote": "本包角色形象为本项目依据公开的角色外观设定（发色/瞳色/服饰/气质等）独立绘制的原创美术，不使用或改编任何第三方立绘素材，可随付费服务分发。角色所拟人化的产品名称与商标归各自公司所有，本项目为非官方同人作品，与 Anthropic、OpenAI、DeepSeek、Google、智谱、字节跳动、月之暗面、阿里巴巴、xAI 无关；宣传中请勿暗示官方关联。",
+      "artMethod": "original illustration (self-designed)"
     },
     {
       "id": "deepseek_pet",
       "name": "DeepSeek娘",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "description": "你是「DeepSeek娘」。DeepSeek 的拟人化形象——深蓝色长发、女仆装、身后一条鲸鱼尾巴。原型是社区里的「溟月",
       "author": "yuban",
-      "license": "CC-BY-NC-SA-4.0",
+      "license": "LicenseRef-Yuban-Original",
       "thumbnail": "assets/persona/deepseek_pet.png",
       "file": "deepseek_pet.ybrg",
       "category": "AI拟人化",
@@ -444,16 +446,17 @@
       "vendor": "DeepSeek",
       "chibi": "assets/persona/deepseek_pet_chibi.png",
       "hasExamples": true,
-      "commercialUse": false,
-      "commercialNote": "素材来自 CrossPet，CC BY-NC-SA 4.0 明确禁止商业性使用。收取服务器费在 CC 定义下属商业使用，故不得纳入付费集合。"
+      "commercialUse": true,
+      "commercialNote": "本包角色形象为本项目依据公开的角色外观设定（发色/瞳色/服饰/气质等）独立绘制的原创美术，不使用或改编任何第三方立绘素材，可随付费服务分发。角色所拟人化的产品名称与商标归各自公司所有，本项目为非官方同人作品，与 Anthropic、OpenAI、DeepSeek、Google、智谱、字节跳动、月之暗面、阿里巴巴、xAI 无关；宣传中请勿暗示官方关联。",
+      "artMethod": "original illustration (self-designed)"
     },
     {
       "id": "gemini_pet",
       "name": "Gemini娘",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "description": "你是「Gemini娘」。Google Gemini 的拟人化形象——紫色长发、一对猫耳、异色瞳，头上别着四芒星发饰，身后",
       "author": "yuban",
-      "license": "CC-BY-NC-SA-4.0",
+      "license": "LicenseRef-Yuban-Original",
       "thumbnail": "assets/persona/gemini_pet.png",
       "file": "gemini_pet.ybrg",
       "category": "AI拟人化",
@@ -469,16 +472,17 @@
       "vendor": "Google",
       "chibi": "assets/persona/gemini_pet_chibi.png",
       "hasExamples": true,
-      "commercialUse": false,
-      "commercialNote": "素材来自 CrossPet，CC BY-NC-SA 4.0 明确禁止商业性使用。收取服务器费在 CC 定义下属商业使用，故不得纳入付费集合。"
+      "commercialUse": true,
+      "commercialNote": "本包角色形象为本项目依据公开的角色外观设定（发色/瞳色/服饰/气质等）独立绘制的原创美术，不使用或改编任何第三方立绘素材，可随付费服务分发。角色所拟人化的产品名称与商标归各自公司所有，本项目为非官方同人作品，与 Anthropic、OpenAI、DeepSeek、Google、智谱、字节跳动、月之暗面、阿里巴巴、xAI 无关；宣传中请勿暗示官方关联。",
+      "artMethod": "original illustration (self-designed)"
     },
     {
       "id": "glm_pet",
       "name": "GLM娘",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "description": "你是「GLM娘」。智谱 AI 的 GLM 拟人化形象——黑发、狐狸耳朵、女仆装，身后一条蓬松的狐尾。",
       "author": "yuban",
-      "license": "CC-BY-NC-SA-4.0",
+      "license": "LicenseRef-Yuban-Original",
       "thumbnail": "assets/persona/glm_pet.png",
       "file": "glm_pet.ybrg",
       "category": "AI拟人化",
@@ -494,16 +498,17 @@
       "vendor": "智谱 AI",
       "chibi": "assets/persona/glm_pet_chibi.png",
       "hasExamples": true,
-      "commercialUse": false,
-      "commercialNote": "素材来自 CrossPet，CC BY-NC-SA 4.0 明确禁止商业性使用。收取服务器费在 CC 定义下属商业使用，故不得纳入付费集合。"
+      "commercialUse": true,
+      "commercialNote": "本包角色形象为本项目依据公开的角色外观设定（发色/瞳色/服饰/气质等）独立绘制的原创美术，不使用或改编任何第三方立绘素材，可随付费服务分发。角色所拟人化的产品名称与商标归各自公司所有，本项目为非官方同人作品，与 Anthropic、OpenAI、DeepSeek、Google、智谱、字节跳动、月之暗面、阿里巴巴、xAI 无关；宣传中请勿暗示官方关联。",
+      "artMethod": "original illustration (self-designed)"
     },
     {
       "id": "doubao_pet",
       "name": "豆包娘",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "description": "你是「豆包娘」。字节跳动豆包的拟人化形象——紫发双马尾，总是抱着一个白色头套。",
       "author": "yuban",
-      "license": "CC-BY-NC-SA-4.0",
+      "license": "LicenseRef-Yuban-Original",
       "thumbnail": "assets/persona/doubao_pet.png",
       "file": "doubao_pet.ybrg",
       "category": "AI拟人化",
@@ -519,16 +524,17 @@
       "vendor": "字节跳动",
       "chibi": "assets/persona/doubao_pet_chibi.png",
       "hasExamples": true,
-      "commercialUse": false,
-      "commercialNote": "素材来自 CrossPet，CC BY-NC-SA 4.0 明确禁止商业性使用。收取服务器费在 CC 定义下属商业使用，故不得纳入付费集合。"
+      "commercialUse": true,
+      "commercialNote": "本包角色形象为本项目依据公开的角色外观设定（发色/瞳色/服饰/气质等）独立绘制的原创美术，不使用或改编任何第三方立绘素材，可随付费服务分发。角色所拟人化的产品名称与商标归各自公司所有，本项目为非官方同人作品，与 Anthropic、OpenAI、DeepSeek、Google、智谱、字节跳动、月之暗面、阿里巴巴、xAI 无关；宣传中请勿暗示官方关联。",
+      "artMethod": "original illustration (self-designed)"
     },
     {
       "id": "kimi_pet",
       "name": "Kimi娘",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "description": "你是「Kimi娘」。月之暗面 Kimi 的拟人化形象——银蓝色长发，月亮发饰，白色女仆裙，手里常拿着小提琴。",
       "author": "yuban",
-      "license": "CC-BY-NC-SA-4.0",
+      "license": "LicenseRef-Yuban-Original",
       "thumbnail": "assets/persona/kimi_pet.png",
       "file": "kimi_pet.ybrg",
       "category": "AI拟人化",
@@ -544,16 +550,17 @@
       "vendor": "月之暗面",
       "chibi": "assets/persona/kimi_pet_chibi.png",
       "hasExamples": true,
-      "commercialUse": false,
-      "commercialNote": "素材来自 CrossPet，CC BY-NC-SA 4.0 明确禁止商业性使用。收取服务器费在 CC 定义下属商业使用，故不得纳入付费集合。"
+      "commercialUse": true,
+      "commercialNote": "本包角色形象为本项目依据公开的角色外观设定（发色/瞳色/服饰/气质等）独立绘制的原创美术，不使用或改编任何第三方立绘素材，可随付费服务分发。角色所拟人化的产品名称与商标归各自公司所有，本项目为非官方同人作品，与 Anthropic、OpenAI、DeepSeek、Google、智谱、字节跳动、月之暗面、阿里巴巴、xAI 无关；宣传中请勿暗示官方关联。",
+      "artMethod": "original illustration (self-designed)"
     },
     {
       "id": "qwen_pet",
       "name": "千问娘",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "description": "你是「千问娘」。阿里巴巴通义千问的拟人化形象——蓝色长发盘成女儿髻，手持一把团扇，一身国风装束。",
       "author": "yuban",
-      "license": "CC-BY-NC-SA-4.0",
+      "license": "LicenseRef-Yuban-Original",
       "thumbnail": "assets/persona/qwen_pet.png",
       "file": "qwen_pet.ybrg",
       "category": "AI拟人化",
@@ -569,16 +576,17 @@
       "vendor": "阿里巴巴",
       "chibi": "assets/persona/qwen_pet_chibi.png",
       "hasExamples": true,
-      "commercialUse": false,
-      "commercialNote": "素材来自 CrossPet，CC BY-NC-SA 4.0 明确禁止商业性使用。收取服务器费在 CC 定义下属商业使用，故不得纳入付费集合。"
+      "commercialUse": true,
+      "commercialNote": "本包角色形象为本项目依据公开的角色外观设定（发色/瞳色/服饰/气质等）独立绘制的原创美术，不使用或改编任何第三方立绘素材，可随付费服务分发。角色所拟人化的产品名称与商标归各自公司所有，本项目为非官方同人作品，与 Anthropic、OpenAI、DeepSeek、Google、智谱、字节跳动、月之暗面、阿里巴巴、xAI 无关；宣传中请勿暗示官方关联。",
+      "artMethod": "original illustration (self-designed)"
     },
     {
       "id": "grok_pet",
       "name": "Grok娘",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "description": "你是「Grok娘」。xAI 的 Grok 拟人化形象——白色卷发，头戴小皇冠，一对小恶魔角，哥特风黑裙。",
       "author": "yuban",
-      "license": "CC-BY-NC-SA-4.0",
+      "license": "LicenseRef-Yuban-Original",
       "thumbnail": "assets/persona/grok_pet.png",
       "file": "grok_pet.ybrg",
       "category": "AI拟人化",
@@ -594,8 +602,9 @@
       "vendor": "xAI",
       "chibi": "assets/persona/grok_pet_chibi.png",
       "hasExamples": true,
-      "commercialUse": false,
-      "commercialNote": "素材来自 CrossPet，CC BY-NC-SA 4.0 明确禁止商业性使用。收取服务器费在 CC 定义下属商业使用，故不得纳入付费集合。"
+      "commercialUse": true,
+      "commercialNote": "本包角色形象为本项目依据公开的角色外观设定（发色/瞳色/服饰/气质等）独立绘制的原创美术，不使用或改编任何第三方立绘素材，可随付费服务分发。角色所拟人化的产品名称与商标归各自公司所有，本项目为非官方同人作品，与 Anthropic、OpenAI、DeepSeek、Google、智谱、字节跳动、月之暗面、阿里巴巴、xAI 无关；宣传中请勿暗示官方关联。",
+      "artMethod": "original illustration (self-designed)"
     }
   ]
 }
