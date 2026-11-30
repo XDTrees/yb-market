@@ -24,7 +24,7 @@ AI 产品拟人化角色单独归入 **AI拟人化** 一类。
 
 | 分类 | 角色 | 作品 |
 | --- | --- | --- |
-| **AI拟人化** | 小肥鱼 | DeepSeek 拟人（原创样例） |
+| **原创样例** | 小肥鱼 | DeepSeek 拟人（自有原创，CC0） |
 | **AI拟人化** | Claude娘 | Anthropic Claude 拟人（CrossPet） |
 | **AI拟人化** | GPT娘 | OpenAI GPT 拟人（CrossPet） |
 | **AI拟人化** | DeepSeek娘 | DeepSeek 拟人（CrossPet） |
