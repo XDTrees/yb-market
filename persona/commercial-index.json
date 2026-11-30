@@ -1,0 +1,28 @@
+{
+  "format": "yb-market-commercial",
+  "version": 1,
+  "note": "本索引仅收录可随付费服务分发的条目（commercialUse=true）。收费模式（含收取服务器费）请只使用本索引的内容。其余条目为粉丝同人创作或 CC BY-NC-SA 授权素材，仅限免费非商业场景，不得纳入付费集合。",
+  "counts": {
+    "commercial": 1,
+    "nonCommercialOnly": 24
+  },
+  "items": [
+    {
+      "id": "xiaofeiyu",
+      "name": "小肥鱼",
+      "version": "1.0.0",
+      "description": "温和、有点笨拙，会犹豫也会退让。住在海边的蓝鲸鱼女孩。",
+      "author": "yuban",
+      "license": "CC0-1.0",
+      "thumbnail": "assets/persona/xiaofeiyu.png",
+      "file": "xiaofeiyu.ybrg",
+      "category": "AI拟人化",
+      "rating": 4.8,
+      "downloads": 1024,
+      "source": "AI拟人化",
+      "vendor": "DeepSeek",
+      "commercialUse": true,
+      "commercialNote": "自有原创素材，CC0 放弃权利，可随付费服务分发；但「DeepSeek」名称与商标归深度求索所有，宣传中请勿暗示官方关联。"
+    }
+  ]
+}

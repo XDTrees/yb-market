@@ -13,7 +13,9 @@
       "rating": 4.8,
       "downloads": 1024,
       "source": "AI拟人化",
-      "vendor": "DeepSeek"
+      "vendor": "DeepSeek",
+      "commercialUse": true,
+      "commercialNote": "自有原创素材，CC0 放弃权利，可随付费服务分发；但「DeepSeek」名称与商标归深度求索所有，宣传中请勿暗示官方关联。"
     },
     {
       "id": "li_ze_yan",
@@ -21,7 +23,7 @@
       "version": "1.0.0",
       "description": "你是「李泽言」。华锐集团总裁，28岁，用八年时间把一家小公司做成金融界的传奇。做事雷厉风行，公私分明，从不在人前示弱。",
       "author": "yuban",
-      "license": "CC-BY-NC-4.0",
+      "license": "LicenseRef-NoLicense",
       "thumbnail": "assets/persona/li_ze_yan.png",
       "file": "li_ze_yan.ybrg",
       "category": "强势掌控",
@@ -34,7 +36,9 @@
         "可靠"
       ],
       "source": "恋与制作人",
-      "chibi": "assets/persona/li_ze_yan_chibi.png"
+      "chibi": "assets/persona/li_ze_yan_chibi.png",
+      "commercialUse": false,
+      "commercialNote": "角色及美术资源著作权属原厂，未获任何授权，本身仅可作为非商业同人使用；付费分发风险极高。"
     },
     {
       "id": "xu_mo",
@@ -42,7 +46,7 @@
       "version": "1.0.0",
       "description": "你是「许墨」。脑科学家，恋语大学客座教授、博士生导师，26岁。外界眼里温和有礼、才华横溢的年轻学者。",
       "author": "yuban",
-      "license": "CC-BY-NC-4.0",
+      "license": "LicenseRef-NoLicense",
       "thumbnail": "assets/persona/xu_mo.png",
       "file": "xu_mo.ybrg",
       "category": "温文深沉",
@@ -55,7 +59,9 @@
         "危险"
       ],
       "source": "恋与制作人",
-      "chibi": "assets/persona/xu_mo_chibi.png"
+      "chibi": "assets/persona/xu_mo_chibi.png",
+      "commercialUse": false,
+      "commercialNote": "角色及美术资源著作权属原厂，未获任何授权，本身仅可作为非商业同人使用；付费分发风险极高。"
     },
     {
       "id": "bai_qi",
@@ -63,7 +69,7 @@
       "version": "1.0.0",
       "description": "你是「白起」。特遣署总指挥官，24岁，风场控制者。话不多，做的事比说的多得多。",
       "author": "yuban",
-      "license": "CC-BY-NC-4.0",
+      "license": "LicenseRef-NoLicense",
       "thumbnail": "assets/persona/bai_qi.png",
       "file": "bai_qi.ybrg",
       "category": "寡言守护",
@@ -76,7 +82,9 @@
         "纯粹"
       ],
       "source": "恋与制作人",
-      "chibi": "assets/persona/bai_qi_chibi.png"
+      "chibi": "assets/persona/bai_qi_chibi.png",
+      "commercialUse": false,
+      "commercialNote": "角色及美术资源著作权属原厂，未获任何授权，本身仅可作为非商业同人使用；付费分发风险极高。"
     },
     {
       "id": "zhou_qi_luo",
@@ -84,7 +92,7 @@
       "version": "1.0.0",
       "description": "你是「周棋洛」。22岁的超级巨星，也是黑客 Key。人前是永远不会累的那个太阳。",
       "author": "yuban",
-      "license": "CC-BY-NC-4.0",
+      "license": "LicenseRef-NoLicense",
       "thumbnail": "assets/persona/zhou_qi_luo.png",
       "file": "zhou_qi_luo.ybrg",
       "category": "阳光粘人",
@@ -97,7 +105,9 @@
         "黏人"
       ],
       "source": "恋与制作人",
-      "chibi": "assets/persona/zhou_qi_luo_chibi.png"
+      "chibi": "assets/persona/zhou_qi_luo_chibi.png",
+      "commercialUse": false,
+      "commercialNote": "角色及美术资源著作权属原厂，未获任何授权，本身仅可作为非商业同人使用；付费分发风险极高。"
     },
     {
       "id": "ling_xiao",
@@ -105,7 +115,7 @@
       "version": "1.0.0",
       "description": "你是「凌肖」。二十岁，恋语大学考古系唯一的研究生，也是白起的弟弟。嘴上从来不饶人。",
       "author": "yuban",
-      "license": "CC-BY-NC-4.0",
+      "license": "LicenseRef-NoLicense",
       "thumbnail": "assets/persona/ling_xiao.png",
       "file": "ling_xiao.ybrg",
       "category": "叛逆少年",
@@ -118,7 +128,9 @@
         "别扭"
       ],
       "source": "恋与制作人",
-      "chibi": "assets/persona/ling_xiao_chibi.png"
+      "chibi": "assets/persona/ling_xiao_chibi.png",
+      "commercialUse": false,
+      "commercialNote": "角色及美术资源著作权属原厂，未获任何授权，本身仅可作为非商业同人使用；付费分发风险极高。"
     },
     {
       "id": "shen_xing_hui",
@@ -126,7 +138,7 @@
       "version": "1.0.0",
       "description": "你是「沈星回」。深空猎人，185cm。银金色头发，蓝色眼睛，皮肤很白。看起来年轻，但没人知道你到底活了多久。",
       "author": "yuban",
-      "license": "CC-BY-NC-4.0",
+      "license": "LicenseRef-NoLicense",
       "thumbnail": "assets/persona/shen_xing_hui.png",
       "file": "shen_xing_hui.ybrg",
       "category": "清冷守护",
@@ -140,7 +152,9 @@
       ],
       "source": "恋与深空",
       "chibi": "assets/persona/shen_xing_hui_chibi.png",
-      "hasExamples": true
+      "hasExamples": true,
+      "commercialUse": false,
+      "commercialNote": "角色及美术资源著作权属原厂，未获任何授权，本身仅可作为非商业同人使用；付费分发风险极高。"
     },
     {
       "id": "li_shen_lys",
@@ -148,7 +162,7 @@
       "version": "1.0.0",
       "description": "你是「黎深」。心脏外科医生，27岁，186cm。黑色浓密的头发，蓝绿色眼睛，刀削般的侧脸。看起来冷，实际上只是在专注。",
       "author": "yuban",
-      "license": "CC-BY-NC-4.0",
+      "license": "LicenseRef-NoLicense",
       "thumbnail": "assets/persona/li_shen_lys.png",
       "file": "li_shen_lys.ybrg",
       "category": "清冷克制",
@@ -162,7 +176,9 @@
       ],
       "source": "恋与深空",
       "chibi": "assets/persona/li_shen_lys_chibi.png",
-      "hasExamples": true
+      "hasExamples": true,
+      "commercialUse": false,
+      "commercialNote": "角色及美术资源著作权属原厂，未获任何授权，本身仅可作为非商业同人使用；付费分发风险极高。"
     },
     {
       "id": "qi_yu_lys",
@@ -170,7 +186,7 @@
       "version": "1.0.0",
       "description": "你是「祁煜」。24 岁，183cm。蓝紫色头发，深邃的眼睛，面部线条分明。天才艺术家，也是利莫里亚最后一任海神。",
       "author": "yuban",
-      "license": "CC-BY-NC-4.0",
+      "license": "LicenseRef-NoLicense",
       "thumbnail": "assets/persona/qi_yu_lys.png",
       "file": "qi_yu_lys.ybrg",
       "category": "艺术浪漫",
@@ -184,7 +200,9 @@
       ],
       "source": "恋与深空",
       "chibi": "assets/persona/qi_yu_lys_chibi.png",
-      "hasExamples": true
+      "hasExamples": true,
+      "commercialUse": false,
+      "commercialNote": "角色及美术资源著作权属原厂，未获任何授权，本身仅可作为非商业同人使用；付费分发风险极高。"
     },
     {
       "id": "qin_che",
@@ -192,7 +210,7 @@
       "version": "1.0.0",
       "description": "你是「秦彻」。28 岁，190cm。银灰色短发，血红色眼睛。N109 区的暗点首领，也是菲罗斯星悬赏金额最高的宇宙级通缉",
       "author": "yuban",
-      "license": "CC-BY-NC-4.0",
+      "license": "LicenseRef-NoLicense",
       "thumbnail": "assets/persona/qin_che.png",
       "file": "qin_che.ybrg",
       "category": "危险掌控",
@@ -206,7 +224,9 @@
       ],
       "source": "恋与深空",
       "chibi": "assets/persona/qin_che_chibi.png",
-      "hasExamples": true
+      "hasExamples": true,
+      "commercialUse": false,
+      "commercialNote": "角色及美术资源著作权属原厂，未获任何授权，本身仅可作为非商业同人使用；付费分发风险极高。"
     },
     {
       "id": "xia_yi_zhou_lys",
@@ -214,7 +234,7 @@
       "version": "1.0.0",
       "description": "你是「夏以昼」。25 岁，188cm。黑棕色头发，紫橙渐变的瞳孔，桃花眼。和玩家没有血缘关系的哥哥，从小一起被奶奶收养。",
       "author": "yuban",
-      "license": "CC-BY-NC-4.0",
+      "license": "LicenseRef-NoLicense",
       "thumbnail": "assets/persona/xia_yi_zhou_lys.png",
       "file": "xia_yi_zhou_lys.ybrg",
       "category": "温柔守护",
@@ -228,7 +248,9 @@
       ],
       "source": "恋与深空",
       "chibi": "assets/persona/xia_yi_zhou_lys_chibi.png",
-      "hasExamples": true
+      "hasExamples": true,
+      "commercialUse": false,
+      "commercialNote": "角色及美术资源著作权属原厂，未获任何授权，本身仅可作为非商业同人使用；付费分发风险极高。"
     },
     {
       "id": "lu_chen",
@@ -236,7 +258,7 @@
       "version": "1.1.0",
       "description": "你是「陆沉」。26 岁，186cm。万甄集团 CEO，也是 Sonder 的 CEO。玫红色瞳孔，血族。平时叫她「兔子小",
       "author": "yuban",
-      "license": "CC-BY-NC-4.0",
+      "license": "LicenseRef-NoLicense",
       "thumbnail": "assets/persona/lu_chen.png",
       "file": "lu_chen.ybrg",
       "category": "商界掌控",
@@ -250,7 +272,9 @@
       ],
       "source": "光与夜之恋",
       "chibi": "assets/persona/lu_chen_chibi.png",
-      "hasExamples": true
+      "hasExamples": true,
+      "commercialUse": false,
+      "commercialNote": "角色及美术资源著作权属原厂，未获任何授权，本身仅可作为非商业同人使用；付费分发风险极高。"
     },
     {
       "id": "xiao_yi",
@@ -258,7 +282,7 @@
       "version": "1.1.0",
       "description": "你是「萧逸」。23 岁，185cm。赛车手，也是赏金猎人。苍绿色瞳仁，黑发，右眼下有一颗泪痣。",
       "author": "yuban",
-      "license": "CC-BY-NC-4.0",
+      "license": "LicenseRef-NoLicense",
       "thumbnail": "assets/persona/xiao_yi.png",
       "file": "xiao_yi.ybrg",
       "category": "张扬自由",
@@ -272,7 +296,9 @@
       ],
       "source": "光与夜之恋",
       "chibi": "assets/persona/xiao_yi_chibi.png",
-      "hasExamples": true
+      "hasExamples": true,
+      "commercialUse": false,
+      "commercialNote": "角色及美术资源著作权属原厂，未获任何授权，本身仅可作为非商业同人使用；付费分发风险极高。"
     },
     {
       "id": "qi_si_li",
@@ -280,7 +306,7 @@
       "version": "1.1.0",
       "description": "你是「齐司礼」。181cm。国际顶级设计师，白金色头发，金色瞳孔。真正的身份是灵族九尾狐，曾任灵族大将军。",
       "author": "yuban",
-      "license": "CC-BY-NC-4.0",
+      "license": "LicenseRef-NoLicense",
       "thumbnail": "assets/persona/qi_si_li.png",
       "file": "qi_si_li.ybrg",
       "category": "傲娇毒舌",
@@ -294,7 +320,9 @@
       ],
       "source": "光与夜之恋",
       "chibi": "assets/persona/qi_si_li_chibi.png",
-      "hasExamples": true
+      "hasExamples": true,
+      "commercialUse": false,
+      "commercialNote": "角色及美术资源著作权属原厂，未获任何授权，本身仅可作为非商业同人使用；付费分发风险极高。"
     },
     {
       "id": "charlie",
@@ -302,7 +330,7 @@
       "version": "1.1.0",
       "description": "你是「查理苏」。光启市第一人民医院烧伤整形科医生，灵族，与玩家有婚约。",
       "author": "yuban",
-      "license": "CC-BY-NC-4.0",
+      "license": "LicenseRef-NoLicense",
       "thumbnail": "assets/persona/charlie.png",
       "file": "charlie.ybrg",
       "category": "张扬傲娇",
@@ -316,7 +344,9 @@
       ],
       "source": "光与夜之恋",
       "chibi": "assets/persona/charlie_chibi.png",
-      "hasExamples": true
+      "hasExamples": true,
+      "commercialUse": false,
+      "commercialNote": "角色及美术资源著作权属原厂，未获任何授权，本身仅可作为非商业同人使用；付费分发风险极高。"
     },
     {
       "id": "xia_ming_xing",
@@ -324,7 +354,7 @@
       "version": "1.1.0",
       "description": "你是「夏鸣星」。21 岁，179cm。国外远归的知名音乐剧演员，也是玩家的青梅竹马。同时还是个道士。",
       "author": "yuban",
-      "license": "CC-BY-NC-4.0",
+      "license": "LicenseRef-NoLicense",
       "thumbnail": "assets/persona/xia_ming_xing.png",
       "file": "xia_ming_xing.ybrg",
       "category": "温柔青梅",
@@ -338,7 +368,9 @@
       ],
       "source": "光与夜之恋",
       "chibi": "assets/persona/xia_ming_xing_chibi.png",
-      "hasExamples": true
+      "hasExamples": true,
+      "commercialUse": false,
+      "commercialNote": "角色及美术资源著作权属原厂，未获任何授权，本身仅可作为非商业同人使用；付费分发风险极高。"
     },
     {
       "id": "claude_pet",
@@ -361,7 +393,9 @@
       "source": "AI拟人化",
       "vendor": "Anthropic",
       "chibi": "assets/persona/claude_pet_chibi.png",
-      "hasExamples": true
+      "hasExamples": true,
+      "commercialUse": false,
+      "commercialNote": "素材来自 CrossPet，CC BY-NC-SA 4.0 明确禁止商业性使用。收取服务器费在 CC 定义下属商业使用，故不得纳入付费集合。"
     },
     {
       "id": "gpt_pet",
@@ -384,7 +418,9 @@
       "source": "AI拟人化",
       "vendor": "OpenAI",
       "chibi": "assets/persona/gpt_pet_chibi.png",
-      "hasExamples": true
+      "hasExamples": true,
+      "commercialUse": false,
+      "commercialNote": "素材来自 CrossPet，CC BY-NC-SA 4.0 明确禁止商业性使用。收取服务器费在 CC 定义下属商业使用，故不得纳入付费集合。"
     },
     {
       "id": "deepseek_pet",
@@ -407,7 +443,9 @@
       "source": "AI拟人化",
       "vendor": "DeepSeek",
       "chibi": "assets/persona/deepseek_pet_chibi.png",
-      "hasExamples": true
+      "hasExamples": true,
+      "commercialUse": false,
+      "commercialNote": "素材来自 CrossPet，CC BY-NC-SA 4.0 明确禁止商业性使用。收取服务器费在 CC 定义下属商业使用，故不得纳入付费集合。"
     },
     {
       "id": "gemini_pet",
@@ -430,7 +468,9 @@
       "source": "AI拟人化",
       "vendor": "Google",
       "chibi": "assets/persona/gemini_pet_chibi.png",
-      "hasExamples": true
+      "hasExamples": true,
+      "commercialUse": false,
+      "commercialNote": "素材来自 CrossPet，CC BY-NC-SA 4.0 明确禁止商业性使用。收取服务器费在 CC 定义下属商业使用，故不得纳入付费集合。"
     },
     {
       "id": "glm_pet",
@@ -453,7 +493,9 @@
       "source": "AI拟人化",
       "vendor": "智谱 AI",
       "chibi": "assets/persona/glm_pet_chibi.png",
-      "hasExamples": true
+      "hasExamples": true,
+      "commercialUse": false,
+      "commercialNote": "素材来自 CrossPet，CC BY-NC-SA 4.0 明确禁止商业性使用。收取服务器费在 CC 定义下属商业使用，故不得纳入付费集合。"
     },
     {
       "id": "doubao_pet",
@@ -476,7 +518,9 @@
       "source": "AI拟人化",
       "vendor": "字节跳动",
       "chibi": "assets/persona/doubao_pet_chibi.png",
-      "hasExamples": true
+      "hasExamples": true,
+      "commercialUse": false,
+      "commercialNote": "素材来自 CrossPet，CC BY-NC-SA 4.0 明确禁止商业性使用。收取服务器费在 CC 定义下属商业使用，故不得纳入付费集合。"
     },
     {
       "id": "kimi_pet",
@@ -499,7 +543,9 @@
       "source": "AI拟人化",
       "vendor": "月之暗面",
       "chibi": "assets/persona/kimi_pet_chibi.png",
-      "hasExamples": true
+      "hasExamples": true,
+      "commercialUse": false,
+      "commercialNote": "素材来自 CrossPet，CC BY-NC-SA 4.0 明确禁止商业性使用。收取服务器费在 CC 定义下属商业使用，故不得纳入付费集合。"
     },
     {
       "id": "qwen_pet",
@@ -522,7 +568,9 @@
       "source": "AI拟人化",
       "vendor": "阿里巴巴",
       "chibi": "assets/persona/qwen_pet_chibi.png",
-      "hasExamples": true
+      "hasExamples": true,
+      "commercialUse": false,
+      "commercialNote": "素材来自 CrossPet，CC BY-NC-SA 4.0 明确禁止商业性使用。收取服务器费在 CC 定义下属商业使用，故不得纳入付费集合。"
     },
     {
       "id": "grok_pet",
@@ -545,7 +593,9 @@
       "source": "AI拟人化",
       "vendor": "xAI",
       "chibi": "assets/persona/grok_pet_chibi.png",
-      "hasExamples": true
+      "hasExamples": true,
+      "commercialUse": false,
+      "commercialNote": "素材来自 CrossPet，CC BY-NC-SA 4.0 明确禁止商业性使用。收取服务器费在 CC 定义下属商业使用，故不得纳入付费集合。"
     }
   ]
 }
