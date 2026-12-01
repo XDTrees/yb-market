@@ -48,6 +48,8 @@
 | `LicenseRef-Yuban-Original` | Claude娘、GPT娘、Kimi娘 | ✅（依据文字设定自绘） |
 | `CC-BY-NC-SA-4.0` | DeepSeek娘、Gemini娘、GLM娘、豆包娘、千问娘、Grok娘 | ❌（以 CrossPet 立绘为参考的衍生作品） |
 
+![九位 AI 娘](docs/images/ai-girls.jpg)
+
 ### 字段说明
 
 `manifest.json`
