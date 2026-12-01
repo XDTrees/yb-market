@@ -40,8 +40,12 @@ def has_alpha_subject(im: Image.Image) -> bool:
     return ext[0] < 40 and ext[1] > 200
 
 
-def corner_white(im: Image.Image, box: int = 64) -> tuple[bool, float]:
-    """四角是否为纯白（不透明图）或完全透明（透明底图）。"""
+def corner_white(im: Image.Image, box: int = 16) -> tuple[bool, float]:
+    """四角是否为纯白（不透明图）或完全透明（透明底图）。
+
+    box 取 16：只检查真正的角落。角色占满画布时，脚部或裙摆可能贴近
+    底边，用 64px 的大块会把主体误判成「背景不干净」。
+    """
     w, h = im.size
     transparent = has_alpha_subject(im)
     if transparent:
@@ -52,8 +56,7 @@ def corner_white(im: Image.Image, box: int = 64) -> tuple[bool, float]:
             for y in range(y0, min(y0 + box, h)):
                 for x in range(x0, min(x0 + box, w)):
                     worst = max(worst, ap[x, y])
-        # 四角应基本全透明（最不透明处 alpha 仍很低）
-        return worst <= 12, float(worst)
+        return worst <= 24, float(worst)
 
     rgb = im.convert("RGB")
     px = rgb.load()
