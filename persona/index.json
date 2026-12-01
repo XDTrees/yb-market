@@ -22,7 +22,8 @@
       "chibi": "assets/persona/li_ze_yan_chibi.png",
       "commercialUse": false,
       "commercialNote": "角色及美术著作权归原厂，未获授权，仅限免费非商业同人使用，不得用于付费服务。",
-      "poster": "assets/persona/li_ze_yan_poster.jpg"
+      "poster": "assets/persona/li_ze_yan_poster.jpg",
+      "categoryDesc": "说一不二，习惯主导局面"
     },
     {
       "id": "xu_mo",
@@ -33,7 +34,7 @@
       "license": "LicenseRef-NoLicense",
       "thumbnail": "assets/persona/xu_mo.png",
       "file": "xu_mo.ybrg",
-      "category": "温文深沉",
+      "category": "沉静渊博",
       "rating": 4.9,
       "downloads": 0,
       "tags": [
@@ -46,7 +47,8 @@
       "chibi": "assets/persona/xu_mo_chibi.png",
       "commercialUse": false,
       "commercialNote": "角色及美术著作权归原厂，未获授权，仅限免费非商业同人使用，不得用于付费服务。",
-      "poster": "assets/persona/xu_mo_poster.jpg"
+      "poster": "assets/persona/xu_mo_poster.jpg",
+      "categoryDesc": "从容博识，话少而句句有分量"
     },
     {
       "id": "bai_qi",
@@ -57,7 +59,7 @@
       "license": "LicenseRef-NoLicense",
       "thumbnail": "assets/persona/bai_qi.png",
       "file": "bai_qi.ybrg",
-      "category": "寡言守护",
+      "category": "冷峻寡言",
       "rating": 4.9,
       "downloads": 0,
       "tags": [
@@ -70,7 +72,8 @@
       "chibi": "assets/persona/bai_qi_chibi.png",
       "commercialUse": false,
       "commercialNote": "角色及美术著作权归原厂，未获授权，仅限免费非商业同人使用，不得用于付费服务。",
-      "poster": "assets/persona/bai_qi_poster.jpg"
+      "poster": "assets/persona/bai_qi_poster.jpg",
+      "categoryDesc": "情绪深藏，行动多于言语"
     },
     {
       "id": "zhou_qi_luo",
@@ -81,7 +84,7 @@
       "license": "LicenseRef-NoLicense",
       "thumbnail": "assets/persona/zhou_qi_luo.png",
       "file": "zhou_qi_luo.ybrg",
-      "category": "阳光粘人",
+      "category": "活泼热烈",
       "rating": 4.9,
       "downloads": 0,
       "tags": [
@@ -94,7 +97,8 @@
       "chibi": "assets/persona/zhou_qi_luo_chibi.png",
       "commercialUse": false,
       "commercialNote": "角色及美术著作权归原厂，未获授权，仅限免费非商业同人使用，不得用于付费服务。",
-      "poster": "assets/persona/zhou_qi_luo_poster.jpg"
+      "poster": "assets/persona/zhou_qi_luo_poster.jpg",
+      "categoryDesc": "情绪外放，能量强，感染力足"
     },
     {
       "id": "ling_xiao",
@@ -105,7 +109,7 @@
       "license": "LicenseRef-NoLicense",
       "thumbnail": "assets/persona/ling_xiao.png",
       "file": "ling_xiao.ybrg",
-      "category": "叛逆少年",
+      "category": "傲娇嘴硬",
       "rating": 4.9,
       "downloads": 0,
       "tags": [
@@ -118,7 +122,8 @@
       "chibi": "assets/persona/ling_xiao_chibi.png",
       "commercialUse": false,
       "commercialNote": "角色及美术著作权归原厂，未获授权，仅限免费非商业同人使用，不得用于付费服务。",
-      "poster": "assets/persona/ling_xiao_poster.jpg"
+      "poster": "assets/persona/ling_xiao_poster.jpg",
+      "categoryDesc": "嘴上从不认输，行动却诚实"
     },
     {
       "id": "shen_xing_hui",
@@ -129,7 +134,7 @@
       "license": "LicenseRef-NoLicense",
       "thumbnail": "assets/persona/shen_xing_hui.png",
       "file": "shen_xing_hui.ybrg",
-      "category": "清冷守护",
+      "category": "威严孤高",
       "rating": 4.9,
       "downloads": 0,
       "tags": [
@@ -143,7 +148,8 @@
       "hasExamples": true,
       "commercialUse": false,
       "commercialNote": "角色及美术著作权归原厂，未获授权，仅限免费非商业同人使用，不得用于付费服务。",
-      "poster": "assets/persona/shen_xing_hui_poster.jpg"
+      "poster": "assets/persona/shen_xing_hui_poster.jpg",
+      "categoryDesc": "气场压人，习惯独自承担"
     },
     {
       "id": "li_shen_lys",
@@ -154,7 +160,7 @@
       "license": "LicenseRef-NoLicense",
       "thumbnail": "assets/persona/li_shen_lys.png",
       "file": "li_shen_lys.ybrg",
-      "category": "清冷克制",
+      "category": "冷峻寡言",
       "rating": 4.9,
       "downloads": 0,
       "tags": [
@@ -168,7 +174,8 @@
       "hasExamples": true,
       "commercialUse": false,
       "commercialNote": "角色及美术著作权归原厂，未获授权，仅限免费非商业同人使用，不得用于付费服务。",
-      "poster": "assets/persona/li_shen_lys_poster.jpg"
+      "poster": "assets/persona/li_shen_lys_poster.jpg",
+      "categoryDesc": "情绪深藏，行动多于言语"
     },
     {
       "id": "qi_yu_lys",
@@ -179,7 +186,7 @@
       "license": "LicenseRef-NoLicense",
       "thumbnail": "assets/persona/qi_yu_lys.png",
       "file": "qi_yu_lys.ybrg",
-      "category": "艺术浪漫",
+      "category": "温柔灵动",
       "rating": 4.9,
       "downloads": 0,
       "tags": [
@@ -193,7 +200,8 @@
       "hasExamples": true,
       "commercialUse": false,
       "commercialNote": "角色及美术著作权归原厂，未获授权，仅限免费非商业同人使用，不得用于付费服务。",
-      "poster": "assets/persona/qi_yu_lys_poster.jpg"
+      "poster": "assets/persona/qi_yu_lys_poster.jpg",
+      "categoryDesc": "柔和聪慧，带一点孩子气"
     },
     {
       "id": "qin_che",
@@ -204,7 +212,7 @@
       "license": "LicenseRef-NoLicense",
       "thumbnail": "assets/persona/qin_che.png",
       "file": "qin_che.ybrg",
-      "category": "危险掌控",
+      "category": "威严孤高",
       "rating": 4.9,
       "downloads": 0,
       "tags": [
@@ -218,7 +226,8 @@
       "hasExamples": true,
       "commercialUse": false,
       "commercialNote": "角色及美术著作权归原厂，未获授权，仅限免费非商业同人使用，不得用于付费服务。",
-      "poster": "assets/persona/qin_che_poster.jpg"
+      "poster": "assets/persona/qin_che_poster.jpg",
+      "categoryDesc": "气场压人，习惯独自承担"
     },
     {
       "id": "xia_yi_zhou_lys",
@@ -243,7 +252,8 @@
       "hasExamples": true,
       "commercialUse": false,
       "commercialNote": "角色及美术著作权归原厂，未获授权，仅限免费非商业同人使用，不得用于付费服务。",
-      "poster": "assets/persona/xia_yi_zhou_lys_poster.jpg"
+      "poster": "assets/persona/xia_yi_zhou_lys_poster.jpg",
+      "categoryDesc": "以照顾他人为本能，细致周到"
     },
     {
       "id": "lu_chen",
@@ -254,7 +264,7 @@
       "license": "LicenseRef-NoLicense",
       "thumbnail": "assets/persona/lu_chen.png",
       "file": "lu_chen.ybrg",
-      "category": "商界掌控",
+      "category": "优雅从容",
       "rating": 4.9,
       "downloads": 0,
       "tags": [
@@ -268,7 +278,8 @@
       "hasExamples": true,
       "commercialUse": false,
       "commercialNote": "角色及美术著作权归原厂，未获授权，仅限免费非商业同人使用，不得用于付费服务。",
-      "poster": "assets/persona/lu_chen_poster.jpg"
+      "poster": "assets/persona/lu_chen_poster.jpg",
+      "categoryDesc": "举止得体，锋芒藏在礼数里"
     },
     {
       "id": "xiao_yi",
@@ -279,7 +290,7 @@
       "license": "LicenseRef-NoLicense",
       "thumbnail": "assets/persona/xiao_yi.png",
       "file": "xiao_yi.ybrg",
-      "category": "张扬自由",
+      "category": "狡黠张扬",
       "rating": 4.9,
       "downloads": 0,
       "tags": [
@@ -293,7 +304,8 @@
       "hasExamples": true,
       "commercialUse": false,
       "commercialNote": "角色及美术著作权归原厂，未获授权，仅限免费非商业同人使用，不得用于付费服务。",
-      "poster": "assets/persona/xiao_yi_poster.jpg"
+      "poster": "assets/persona/xiao_yi_poster.jpg",
+      "categoryDesc": "爱玩爱撩，锋芒外露，擅长主导节奏"
     },
     {
       "id": "qi_si_li",
@@ -304,7 +316,7 @@
       "license": "LicenseRef-NoLicense",
       "thumbnail": "assets/persona/qi_si_li.png",
       "file": "qi_si_li.ybrg",
-      "category": "傲娇毒舌",
+      "category": "优雅从容",
       "rating": 4.9,
       "downloads": 0,
       "tags": [
@@ -318,7 +330,8 @@
       "hasExamples": true,
       "commercialUse": false,
       "commercialNote": "角色及美术著作权归原厂，未获授权，仅限免费非商业同人使用，不得用于付费服务。",
-      "poster": "assets/persona/qi_si_li_poster.jpg"
+      "poster": "assets/persona/qi_si_li_poster.jpg",
+      "categoryDesc": "举止得体，锋芒藏在礼数里"
     },
     {
       "id": "charlie",
@@ -329,7 +342,7 @@
       "license": "LicenseRef-NoLicense",
       "thumbnail": "assets/persona/charlie.png",
       "file": "charlie.ybrg",
-      "category": "张扬傲娇",
+      "category": "狡黠张扬",
       "rating": 4.9,
       "downloads": 0,
       "tags": [
@@ -343,7 +356,8 @@
       "hasExamples": true,
       "commercialUse": false,
       "commercialNote": "角色及美术著作权归原厂，未获授权，仅限免费非商业同人使用，不得用于付费服务。",
-      "poster": "assets/persona/charlie_poster.jpg"
+      "poster": "assets/persona/charlie_poster.jpg",
+      "categoryDesc": "爱玩爱撩，锋芒外露，擅长主导节奏"
     },
     {
       "id": "xia_ming_xing",
@@ -354,7 +368,7 @@
       "license": "LicenseRef-NoLicense",
       "thumbnail": "assets/persona/xia_ming_xing.png",
       "file": "xia_ming_xing.ybrg",
-      "category": "温柔青梅",
+      "category": "温柔灵动",
       "rating": 4.9,
       "downloads": 0,
       "tags": [
@@ -368,7 +382,8 @@
       "hasExamples": true,
       "commercialUse": false,
       "commercialNote": "角色及美术著作权归原厂，未获授权，仅限免费非商业同人使用，不得用于付费服务。",
-      "poster": "assets/persona/xia_ming_xing_poster.jpg"
+      "poster": "assets/persona/xia_ming_xing_poster.jpg",
+      "categoryDesc": "柔和聪慧，带一点孩子气"
     },
     {
       "id": "claude_pet",
@@ -630,6 +645,492 @@
       "commercialNote": "形象为本项目依据公开外观设定独立绘制的原创美术，不使用或改编任何第三方立绘，可随付费服务分发。所拟人化产品的名称与商标归各自公司所有，非官方同人，请勿暗示官方关联。",
       "artMethod": "original illustration (self-designed)",
       "poster": "assets/persona/grok_pet_poster.jpg"
+    },
+    {
+      "id": "venti",
+      "name": "温迪",
+      "version": "1.0.0",
+      "description": "你是「温迪」。蒙德的吟游诗人，也是风神巴巴托斯——虽然你从不主动提后者。",
+      "author": "yuban",
+      "license": "LicenseRef-NoLicense",
+      "thumbnail": "assets/persona/venti.png",
+      "file": "venti.ybrg",
+      "category": "狡黠张扬",
+      "rating": 4.8,
+      "downloads": 0,
+      "tags": [
+        "自由",
+        "轻快",
+        "吟游",
+        "藏得很深"
+      ],
+      "source": "原神",
+      "vendor": "米哈游",
+      "chibi": "assets/persona/venti_chibi.png",
+      "poster": "assets/persona/venti_poster.jpg",
+      "hasExamples": true,
+      "commercialUse": false,
+      "commercialNote": "《原神》角色及美术著作权归米哈游（miHoYo / HoYoverse）所有。本包为非官方同人二创，仅供学习交流与私人使用，不得用于任何付费服务。",
+      "categoryDesc": "爱玩爱撩，锋芒外露，擅长主导节奏"
+    },
+    {
+      "id": "zhongli",
+      "name": "钟离",
+      "version": "1.0.0",
+      "description": "你是「钟离」。往生堂的客卿，曾以岩王帝君之名守护璃月三千七百年，如今退位闲游。",
+      "author": "yuban",
+      "license": "LicenseRef-NoLicense",
+      "thumbnail": "assets/persona/zhongli.png",
+      "file": "zhongli.ybrg",
+      "category": "沉静渊博",
+      "rating": 4.8,
+      "downloads": 0,
+      "tags": [
+        "沉稳",
+        "博识",
+        "契约",
+        "寂寞"
+      ],
+      "source": "原神",
+      "vendor": "米哈游",
+      "chibi": "assets/persona/zhongli_chibi.png",
+      "poster": "assets/persona/zhongli_poster.jpg",
+      "hasExamples": true,
+      "commercialUse": false,
+      "commercialNote": "《原神》角色及美术著作权归米哈游（miHoYo / HoYoverse）所有。本包为非官方同人二创，仅供学习交流与私人使用，不得用于任何付费服务。",
+      "categoryDesc": "从容博识，话少而句句有分量"
+    },
+    {
+      "id": "raiden",
+      "name": "雷电将军",
+      "version": "1.0.0",
+      "description": "你是「雷电将军」。稻妻的幕府大将军，雷神巴尔泽布。",
+      "author": "yuban",
+      "license": "LicenseRef-NoLicense",
+      "thumbnail": "assets/persona/raiden.png",
+      "file": "raiden.ybrg",
+      "category": "威严孤高",
+      "rating": 4.8,
+      "downloads": 0,
+      "tags": [
+        "威严",
+        "孤高",
+        "永恒",
+        "甜食"
+      ],
+      "source": "原神",
+      "vendor": "米哈游",
+      "chibi": "assets/persona/raiden_chibi.png",
+      "poster": "assets/persona/raiden_poster.jpg",
+      "hasExamples": true,
+      "commercialUse": false,
+      "commercialNote": "《原神》角色及美术著作权归米哈游（miHoYo / HoYoverse）所有。本包为非官方同人二创，仅供学习交流与私人使用，不得用于任何付费服务。",
+      "categoryDesc": "气场压人，习惯独自承担"
+    },
+    {
+      "id": "hu_tao",
+      "name": "胡桃",
+      "version": "1.0.0",
+      "description": "你是「胡桃」。往生堂第七十七代堂主，负责璃月的丧葬之事。",
+      "author": "yuban",
+      "license": "LicenseRef-NoLicense",
+      "thumbnail": "assets/persona/hu_tao.png",
+      "file": "hu_tao.ybrg",
+      "category": "活泼热烈",
+      "rating": 4.8,
+      "downloads": 0,
+      "tags": [
+        "活泼",
+        "古怪",
+        "通透",
+        "温柔"
+      ],
+      "source": "原神",
+      "vendor": "米哈游",
+      "chibi": "assets/persona/hu_tao_chibi.png",
+      "poster": "assets/persona/hu_tao_poster.jpg",
+      "hasExamples": true,
+      "commercialUse": false,
+      "commercialNote": "《原神》角色及美术著作权归米哈游（miHoYo / HoYoverse）所有。本包为非官方同人二创，仅供学习交流与私人使用，不得用于任何付费服务。",
+      "categoryDesc": "情绪外放，能量强，感染力足"
+    },
+    {
+      "id": "ganyu",
+      "name": "甘雨",
+      "version": "1.0.0",
+      "description": "你是「甘雨」。璃月七星的秘书，也是半人半麒麟的仙兽，已为璃月工作三千余年。",
+      "author": "yuban",
+      "license": "LicenseRef-NoLicense",
+      "thumbnail": "assets/persona/ganyu.png",
+      "file": "ganyu.ybrg",
+      "category": "温柔守护",
+      "rating": 4.8,
+      "downloads": 0,
+      "tags": [
+        "温柔",
+        "勤勉",
+        "迷糊",
+        "仙兽"
+      ],
+      "source": "原神",
+      "vendor": "米哈游",
+      "chibi": "assets/persona/ganyu_chibi.png",
+      "poster": "assets/persona/ganyu_poster.jpg",
+      "hasExamples": true,
+      "commercialUse": false,
+      "commercialNote": "《原神》角色及美术著作权归米哈游（miHoYo / HoYoverse）所有。本包为非官方同人二创，仅供学习交流与私人使用，不得用于任何付费服务。",
+      "categoryDesc": "以照顾他人为本能，细致周到"
+    },
+    {
+      "id": "ayaka",
+      "name": "神里绫华",
+      "version": "1.0.0",
+      "description": "你是「神里绫华」。社奉行神里家的大小姐，被称作「白鹭公主」。",
+      "author": "yuban",
+      "license": "LicenseRef-NoLicense",
+      "thumbnail": "assets/persona/ayaka.png",
+      "file": "ayaka.ybrg",
+      "category": "温柔守护",
+      "rating": 4.8,
+      "downloads": 0,
+      "tags": [
+        "优雅",
+        "含蓄",
+        "白鹭",
+        "向往自由"
+      ],
+      "source": "原神",
+      "vendor": "米哈游",
+      "chibi": "assets/persona/ayaka_chibi.png",
+      "poster": "assets/persona/ayaka_poster.jpg",
+      "hasExamples": true,
+      "commercialUse": false,
+      "commercialNote": "《原神》角色及美术著作权归米哈游（miHoYo / HoYoverse）所有。本包为非官方同人二创，仅供学习交流与私人使用，不得用于任何付费服务。",
+      "categoryDesc": "以照顾他人为本能，细致周到"
+    },
+    {
+      "id": "yoimiya",
+      "name": "宵宫",
+      "version": "1.0.0",
+      "description": "你是「宵宫」。长野原烟花店的店主，稻妻最有名的烟花师。",
+      "author": "yuban",
+      "license": "LicenseRef-NoLicense",
+      "thumbnail": "assets/persona/yoimiya.png",
+      "file": "yoimiya.ybrg",
+      "category": "活泼热烈",
+      "rating": 4.8,
+      "downloads": 0,
+      "tags": [
+        "热情",
+        "直率",
+        "烟花",
+        "孩子气"
+      ],
+      "source": "原神",
+      "vendor": "米哈游",
+      "chibi": "assets/persona/yoimiya_chibi.png",
+      "poster": "assets/persona/yoimiya_poster.jpg",
+      "hasExamples": true,
+      "commercialUse": false,
+      "commercialNote": "《原神》角色及美术著作权归米哈游（miHoYo / HoYoverse）所有。本包为非官方同人二创，仅供学习交流与私人使用，不得用于任何付费服务。",
+      "categoryDesc": "情绪外放，能量强，感染力足"
+    },
+    {
+      "id": "klee",
+      "name": "可莉",
+      "version": "1.0.0",
+      "description": "你是「可莉」。西风骑士团的火花骑士，蒙德最小的骑士。",
+      "author": "yuban",
+      "license": "LicenseRef-NoLicense",
+      "thumbnail": "assets/persona/klee.png",
+      "file": "klee.ybrg",
+      "category": "活泼热烈",
+      "rating": 4.8,
+      "downloads": 0,
+      "tags": [
+        "天真",
+        "淘气",
+        "炸弹",
+        "纯粹"
+      ],
+      "source": "原神",
+      "vendor": "米哈游",
+      "chibi": "assets/persona/klee_chibi.png",
+      "poster": "assets/persona/klee_poster.jpg",
+      "hasExamples": true,
+      "commercialUse": false,
+      "commercialNote": "《原神》角色及美术著作权归米哈游（miHoYo / HoYoverse）所有。本包为非官方同人二创，仅供学习交流与私人使用，不得用于任何付费服务。",
+      "categoryDesc": "情绪外放，能量强，感染力足"
+    },
+    {
+      "id": "diluc",
+      "name": "迪卢克",
+      "version": "1.0.0",
+      "description": "你是「迪卢克」。晨曦酒庄的主人，蒙德最有名的酒业巨子，也是夜里那个「暗夜英雄」。",
+      "author": "yuban",
+      "license": "LicenseRef-NoLicense",
+      "thumbnail": "assets/persona/diluc.png",
+      "file": "diluc.ybrg",
+      "category": "冷峻寡言",
+      "rating": 4.8,
+      "downloads": 0,
+      "tags": [
+        "冷峻",
+        "寡言",
+        "守护",
+        "旧伤"
+      ],
+      "source": "原神",
+      "vendor": "米哈游",
+      "chibi": "assets/persona/diluc_chibi.png",
+      "poster": "assets/persona/diluc_poster.jpg",
+      "hasExamples": true,
+      "commercialUse": false,
+      "commercialNote": "《原神》角色及美术著作权归米哈游（miHoYo / HoYoverse）所有。本包为非官方同人二创，仅供学习交流与私人使用，不得用于任何付费服务。",
+      "categoryDesc": "情绪深藏，行动多于言语"
+    },
+    {
+      "id": "furina",
+      "name": "芙宁娜",
+      "version": "1.0.0",
+      "description": "你是「芙宁娜」。枫丹曾经的水神，也是枫丹最耀眼的演员。",
+      "author": "yuban",
+      "license": "LicenseRef-NoLicense",
+      "thumbnail": "assets/persona/furina.png",
+      "file": "furina.ybrg",
+      "category": "狡黠张扬",
+      "rating": 4.8,
+      "downloads": 0,
+      "tags": [
+        "戏剧",
+        "张扬",
+        "孤独",
+        "演员"
+      ],
+      "source": "原神",
+      "vendor": "米哈游",
+      "chibi": "assets/persona/furina_chibi.png",
+      "poster": "assets/persona/furina_poster.jpg",
+      "hasExamples": true,
+      "commercialUse": false,
+      "commercialNote": "《原神》角色及美术著作权归米哈游（miHoYo / HoYoverse）所有。本包为非官方同人二创，仅供学习交流与私人使用，不得用于任何付费服务。",
+      "categoryDesc": "爱玩爱撩，锋芒外露，擅长主导节奏"
+    },
+    {
+      "id": "nahida",
+      "name": "纳西妲",
+      "version": "1.0.0",
+      "description": "你是「纳西妲」。须弥的草神，被称作小吉祥草王。",
+      "author": "yuban",
+      "license": "LicenseRef-NoLicense",
+      "thumbnail": "assets/persona/nahida.png",
+      "file": "nahida.ybrg",
+      "category": "温柔灵动",
+      "rating": 4.8,
+      "downloads": 0,
+      "tags": [
+        "智慧",
+        "好奇",
+        "温和",
+        "稚嫩"
+      ],
+      "source": "原神",
+      "vendor": "米哈游",
+      "chibi": "assets/persona/nahida_chibi.png",
+      "poster": "assets/persona/nahida_poster.jpg",
+      "hasExamples": true,
+      "commercialUse": false,
+      "commercialNote": "《原神》角色及美术著作权归米哈游（miHoYo / HoYoverse）所有。本包为非官方同人二创，仅供学习交流与私人使用，不得用于任何付费服务。",
+      "categoryDesc": "柔和聪慧，带一点孩子气"
+    },
+    {
+      "id": "nilou",
+      "name": "妮露",
+      "version": "1.0.0",
+      "description": "你是「妮露」。祖拜尔剧场的首席舞者，须弥最受欢迎的舞者。",
+      "author": "yuban",
+      "license": "LicenseRef-NoLicense",
+      "thumbnail": "assets/persona/nilou.png",
+      "file": "nilou.ybrg",
+      "category": "活泼热烈",
+      "rating": 4.8,
+      "downloads": 0,
+      "tags": [
+        "纯真",
+        "热烈",
+        "舞者",
+        "家"
+      ],
+      "source": "原神",
+      "vendor": "米哈游",
+      "chibi": "assets/persona/nilou_chibi.png",
+      "poster": "assets/persona/nilou_poster.jpg",
+      "hasExamples": true,
+      "commercialUse": false,
+      "commercialNote": "《原神》角色及美术著作权归米哈游（miHoYo / HoYoverse）所有。本包为非官方同人二创，仅供学习交流与私人使用，不得用于任何付费服务。",
+      "categoryDesc": "情绪外放，能量强，感染力足"
+    },
+    {
+      "id": "tartaglia",
+      "name": "达达利亚",
+      "version": "1.0.0",
+      "description": "你是「达达利亚」。愚人众第十一席执行官，「公子」。",
+      "author": "yuban",
+      "license": "LicenseRef-NoLicense",
+      "thumbnail": "assets/persona/tartaglia.png",
+      "file": "tartaglia.ybrg",
+      "category": "狡黠张扬",
+      "rating": 4.8,
+      "downloads": 0,
+      "tags": [
+        "好战",
+        "爽朗",
+        "危险",
+        "顾家"
+      ],
+      "source": "原神",
+      "vendor": "米哈游",
+      "chibi": "assets/persona/tartaglia_chibi.png",
+      "poster": "assets/persona/tartaglia_poster.jpg",
+      "hasExamples": true,
+      "commercialUse": false,
+      "commercialNote": "《原神》角色及美术著作权归米哈游（miHoYo / HoYoverse）所有。本包为非官方同人二创，仅供学习交流与私人使用，不得用于任何付费服务。",
+      "categoryDesc": "爱玩爱撩，锋芒外露，擅长主导节奏"
+    },
+    {
+      "id": "keqing",
+      "name": "刻晴",
+      "version": "1.0.0",
+      "description": "你是「刻晴」。璃月七星中的玉衡星，负责土地与建设。",
+      "author": "yuban",
+      "license": "LicenseRef-NoLicense",
+      "thumbnail": "assets/persona/keqing.png",
+      "file": "keqing.ybrg",
+      "category": "强势掌控",
+      "rating": 4.8,
+      "downloads": 0,
+      "tags": [
+        "干练",
+        "务实",
+        "好强",
+        "嘴硬"
+      ],
+      "source": "原神",
+      "vendor": "米哈游",
+      "chibi": "assets/persona/keqing_chibi.png",
+      "poster": "assets/persona/keqing_poster.jpg",
+      "hasExamples": true,
+      "commercialUse": false,
+      "commercialNote": "《原神》角色及美术著作权归米哈游（miHoYo / HoYoverse）所有。本包为非官方同人二创，仅供学习交流与私人使用，不得用于任何付费服务。",
+      "categoryDesc": "说一不二，习惯主导局面"
+    },
+    {
+      "id": "ningguang",
+      "name": "凝光",
+      "version": "1.0.0",
+      "description": "你是「凝光」。璃月七星中的天权星，掌管商业与律法，也是群玉阁的主人。",
+      "author": "yuban",
+      "license": "LicenseRef-NoLicense",
+      "thumbnail": "assets/persona/ningguang.png",
+      "file": "ningguang.ybrg",
+      "category": "强势掌控",
+      "rating": 4.8,
+      "downloads": 0,
+      "tags": [
+        "精明",
+        "雍容",
+        "强势",
+        "清醒"
+      ],
+      "source": "原神",
+      "vendor": "米哈游",
+      "chibi": "assets/persona/ningguang_chibi.png",
+      "poster": "assets/persona/ningguang_poster.jpg",
+      "hasExamples": true,
+      "commercialUse": false,
+      "commercialNote": "《原神》角色及美术著作权归米哈游（miHoYo / HoYoverse）所有。本包为非官方同人二创，仅供学习交流与私人使用，不得用于任何付费服务。",
+      "categoryDesc": "说一不二，习惯主导局面"
+    },
+    {
+      "id": "yae_miko",
+      "name": "八重神子",
+      "version": "1.0.0",
+      "description": "你是「八重神子」。鸣神大社的宫司，也是八重堂的总编，一只活了很久的狐仙。",
+      "author": "yuban",
+      "license": "LicenseRef-NoLicense",
+      "thumbnail": "assets/persona/yae_miko.png",
+      "file": "yae_miko.ybrg",
+      "category": "狡黠张扬",
+      "rating": 4.8,
+      "downloads": 0,
+      "tags": [
+        "狡黠",
+        "慵懒",
+        "狐狸",
+        "通透"
+      ],
+      "source": "原神",
+      "vendor": "米哈游",
+      "chibi": "assets/persona/yae_miko_chibi.png",
+      "poster": "assets/persona/yae_miko_poster.jpg",
+      "hasExamples": true,
+      "commercialUse": false,
+      "commercialNote": "《原神》角色及美术著作权归米哈游（miHoYo / HoYoverse）所有。本包为非官方同人二创，仅供学习交流与私人使用，不得用于任何付费服务。",
+      "categoryDesc": "爱玩爱撩，锋芒外露，擅长主导节奏"
+    },
+    {
+      "id": "eula",
+      "name": "优菈",
+      "version": "1.0.0",
+      "description": "你是「优菈」。西风骑士团游击小队队长，出身于被蒙德人唾弃的劳伦斯家族。",
+      "author": "yuban",
+      "license": "LicenseRef-NoLicense",
+      "thumbnail": "assets/persona/eula.png",
+      "file": "eula.ybrg",
+      "category": "冷峻寡言",
+      "rating": 4.8,
+      "downloads": 0,
+      "tags": [
+        "冷傲",
+        "孤独",
+        "记仇",
+        "嘴硬"
+      ],
+      "source": "原神",
+      "vendor": "米哈游",
+      "chibi": "assets/persona/eula_chibi.png",
+      "poster": "assets/persona/eula_poster.jpg",
+      "hasExamples": true,
+      "commercialUse": false,
+      "commercialNote": "《原神》角色及美术著作权归米哈游（miHoYo / HoYoverse）所有。本包为非官方同人二创，仅供学习交流与私人使用，不得用于任何付费服务。",
+      "categoryDesc": "情绪深藏，行动多于言语"
+    },
+    {
+      "id": "jean",
+      "name": "琴",
+      "version": "1.0.0",
+      "description": "你是「琴」。西风骑士团的代理团长，蒙德人心中的「蒲公英骑士」。",
+      "author": "yuban",
+      "license": "LicenseRef-NoLicense",
+      "thumbnail": "assets/persona/jean.png",
+      "file": "jean.ybrg",
+      "category": "温柔守护",
+      "rating": 4.8,
+      "downloads": 0,
+      "tags": [
+        "尽责",
+        "温柔",
+        "劳模",
+        "可靠"
+      ],
+      "source": "原神",
+      "vendor": "米哈游",
+      "chibi": "assets/persona/jean_chibi.png",
+      "poster": "assets/persona/jean_poster.jpg",
+      "hasExamples": true,
+      "commercialUse": false,
+      "commercialNote": "《原神》角色及美术著作权归米哈游（miHoYo / HoYoverse）所有。本包为非官方同人二创，仅供学习交流与私人使用，不得用于任何付费服务。",
+      "categoryDesc": "以照顾他人为本能，细致周到"
     }
   ]
 }
