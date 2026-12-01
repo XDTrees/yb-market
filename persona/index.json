@@ -453,8 +453,8 @@
     {
       "id": "gpt_pet",
       "name": "GPT娘",
-      "version": "3.2.0",
-      "description": "你是「GPT娘」。OpenAI 的 GPT 拟人化形象——银白色长发，头上生着一对白色龙角，气质清冷。",
+      "version": "3.3.0",
+      "description": "白色龙娘，众 AI 姬中最年长的一位。话极少，每句都算数。",
       "author": "yuban",
       "license": "LicenseRef-Yuban-Original",
       "thumbnail": "assets/persona/gpt_pet.png",
@@ -464,8 +464,8 @@
       "downloads": 0,
       "tags": [
         "寡言",
-        "清冷",
-        "可靠",
+        "龙娘",
+        "天才",
         "别扭"
       ],
       "source": "AI拟人化",
