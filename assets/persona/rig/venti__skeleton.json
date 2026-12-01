@@ -1,0 +1,185 @@
+{
+  "format": "yuban-skeleton-v1",
+  "imageSize": {
+    "w": 309,
+    "h": 512
+  },
+  "coordinateSystem": "normalized-0-1, origin top-left",
+  "boneCount": 24,
+  "bones": [
+    {
+      "name": "root",
+      "parent": null,
+      "x": 0.4984,
+      "y": 0.9961,
+      "length": 0
+    },
+    {
+      "name": "hip",
+      "parent": "root",
+      "x": 0.4984,
+      "y": 0.6191,
+      "length": 0
+    },
+    {
+      "name": "spine",
+      "parent": "hip",
+      "x": 0.4984,
+      "y": 0.5469,
+      "length": 0
+    },
+    {
+      "name": "chest",
+      "parent": "spine",
+      "x": 0.4984,
+      "y": 0.4668,
+      "length": 0
+    },
+    {
+      "name": "neck",
+      "parent": "chest",
+      "x": 0.4984,
+      "y": 0.3887,
+      "length": 0
+    },
+    {
+      "name": "head",
+      "parent": "neck",
+      "x": 0.4984,
+      "y": 0.2031,
+      "length": 0
+    },
+    {
+      "name": "shoulder_l",
+      "parent": "chest",
+      "x": 0.3454,
+      "y": 0.4199,
+      "length": 0
+    },
+    {
+      "name": "shoulder_r",
+      "parent": "chest",
+      "x": 0.6513,
+      "y": 0.4199,
+      "length": 0
+    },
+    {
+      "name": "arm_l_upper",
+      "parent": "shoulder_l",
+      "x": 0.4984,
+      "y": 0.498,
+      "length": 0
+    },
+    {
+      "name": "arm_r_upper",
+      "parent": "shoulder_r",
+      "x": 0.4984,
+      "y": 0.498,
+      "length": 0
+    },
+    {
+      "name": "arm_l_lower",
+      "parent": "arm_l_upper",
+      "x": 0.4984,
+      "y": 0.5957,
+      "length": 0
+    },
+    {
+      "name": "arm_r_lower",
+      "parent": "arm_r_upper",
+      "x": 0.4984,
+      "y": 0.5957,
+      "length": 0
+    },
+    {
+      "name": "leg_l_upper",
+      "parent": "hip",
+      "x": 0.4984,
+      "y": 0.6426,
+      "length": 0
+    },
+    {
+      "name": "leg_r_upper",
+      "parent": "hip",
+      "x": 0.4984,
+      "y": 0.6426,
+      "length": 0
+    },
+    {
+      "name": "leg_l_lower",
+      "parent": "leg_l_upper",
+      "x": 0.4984,
+      "y": 0.8125,
+      "length": 0
+    },
+    {
+      "name": "leg_r_lower",
+      "parent": "leg_r_upper",
+      "x": 0.4984,
+      "y": 0.8125,
+      "length": 0
+    },
+    {
+      "name": "arm_upper_l",
+      "parent": null,
+      "x": 0.3634,
+      "y": 0.498,
+      "length": 0
+    },
+    {
+      "name": "arm_upper_r",
+      "parent": null,
+      "x": 0.6333,
+      "y": 0.498,
+      "length": 0
+    },
+    {
+      "name": "arm_lower_l",
+      "parent": null,
+      "x": 0.2168,
+      "y": 0.5957,
+      "length": 0
+    },
+    {
+      "name": "arm_lower_r",
+      "parent": null,
+      "x": 0.8188,
+      "y": 0.5957,
+      "length": 0
+    },
+    {
+      "name": "leg_upper_l",
+      "parent": null,
+      "x": 0.3994,
+      "y": 0.6426,
+      "length": 0
+    },
+    {
+      "name": "leg_upper_r",
+      "parent": null,
+      "x": 0.5973,
+      "y": 0.6426,
+      "length": 0
+    },
+    {
+      "name": "leg_lower_l",
+      "parent": null,
+      "x": 0.1715,
+      "y": 0.8125,
+      "length": 0
+    },
+    {
+      "name": "leg_lower_r",
+      "parent": null,
+      "x": 0.877,
+      "y": 0.8125,
+      "length": 0
+    }
+  ],
+  "notes": [
+    "坐标为归一化值（0~1），乘以图片宽高即为像素位置",
+    "导入 Spine 时需转为居中坐标并翻转 Y 轴",
+    "root 为单根骨骼，位于脚底中点",
+    "左右以角色自身视角为准"
+  ]
+}

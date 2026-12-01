@@ -106,6 +106,28 @@
 > 请勿暗示与 Anthropic、OpenAI、DeepSeek、Google、智谱、字节跳动、
 > 月之暗面、阿里巴巴、xAI 存在官方关联。
 
+### 骨骼点标注
+
+**全部 42 位角色均已生成骨骼标注**，位于 `assets/persona/rig/`：
+
+| 文件 | 内容 |
+| --- | --- |
+| `<id>__skeleton.json` | 16 个关节点的归一化坐标（0~1）+ 父级关系 + 坐标系说明 |
+| `<id>__rig.png` | 带关节标记与骨骼连线的示意图，供人工核对 |
+
+16 个关节点：`root` `hip` `spine` `chest` `neck` `head`
+`shoulder_l/r` `arm_l/r_upper` `arm_l/r_lower` `leg_l/r_upper` `leg_l/r_lower`
+
+> 标注为**自动估算**，可直接作为 Spine / Live2D 绑定的初始骨架，
+> 但手臂被宽袍或大袖遮挡的角色（如钟离），横向位置是比例推断值，
+> 需在绑定软件里手工微调。
+
+生成工具：[`tools/rig_annotate.py`](../tools/rig_annotate.py)
+
+```bash
+python tools/rig_annotate.py assets/persona/<id>_chibi.png --out-dir assets/persona/rig
+```
+
 ## 版权声明
 
 `persona/` 下的游戏角色均为**粉丝二创（同人）**作品，依据公开的官方设定蒸馏整理，

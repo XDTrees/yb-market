@@ -65,7 +65,26 @@ PARENT = {
 
 
 def subject_mask(im: Image.Image, tol=246):
-    """纯白底 → 布尔掩码（True=主体）。"""
+    """求主体掩码（True=主体）。
+
+    优先用 alpha 通道（透明 PNG）；没有 alpha 时退回「非白像素」判断。
+    """
+    if im.mode == "RGBA" or "A" in im.getbands():
+        a = im.getchannel("A")
+        w, h = a.size
+        ap = a.load()
+        mask = bytearray(w * h)
+        for y in range(h):
+            row = y * w
+            for x in range(w):
+                if ap[x, y] > 40:
+                    mask[row + x] = 1
+        # alpha 全不透明（等于没有透明信息）时退回白色判断
+        if sum(mask) > w * h * 0.98:
+            pass
+        else:
+            return mask, w, h
+
     rgb = im.convert("RGB")
     w, h = rgb.size
     px = rgb.load()
@@ -212,6 +231,13 @@ def estimate(im: Image.Image):
         elif len(segs) == 2:
             pts[f"{key}_l"] = (segs[0][0], y)
             pts[f"{key}_r"] = (segs[-1][0], y)
+        else:
+            # 手臂与躯干粘连（袍子/袖子遮住）→ 按体宽比例估算左右位置，
+            # 供人工在 Spine 里微调
+            span = {"shoulder": 0.34, "arm_upper": 0.30, "arm_lower": 0.26}[key]
+            half = bw * span / 2
+            pts[f"{key}_l"] = (cx_body - half, y)
+            pts[f"{key}_r"] = (cx_body + half, y)
 
     # 腿：在髋/膝高度找两段
     for key, vr in (("leg_upper", v["leg_l_upper"]),
@@ -223,6 +249,10 @@ def estimate(im: Image.Image):
         if len(segs) >= 2:
             pts[f"{key}_l"] = (segs[0][0], y)
             pts[f"{key}_r"] = (segs[-1][0], y)
+        else:
+            half = bw * 0.11
+            pts[f"{key}_l"] = (cx_body - half, y)
+            pts[f"{key}_r"] = (cx_body + half, y)
 
     out = {}
     for name, (px_, py_) in pts.items():
@@ -233,12 +263,15 @@ def estimate(im: Image.Image):
 
 
 def draw_annotated(im: Image.Image, pts: dict, out_path: Path):
-    canvas = im.convert("RGBA").copy()
-    # 白底画布
-    bg = Image.new("RGB", canvas.size, (250, 250, 252))
-    bg.paste(canvas, (0, 0), canvas)
-    d = ImageDraw.Draw(bg)
-    w, h = bg.size
+    """渲染带骨骼标记的示意图。"""
+    w, h = im.size
+    # 统一铺一层浅色底，透明图也能看清
+    base = Image.new("RGB", (w, h), (250, 250, 252))
+    if im.mode == "RGBA":
+        base.paste(im, (0, 0), im)
+    else:
+        base.paste(im.convert("RGB"), (0, 0))
+    d = ImageDraw.Draw(base)
 
     # 先画骨骼连线
     for child, parent in PARENT.items():
@@ -265,7 +298,7 @@ def draw_annotated(im: Image.Image, pts: dict, out_path: Path):
         x, y = nx * w, ny * h
         d.text((x + 8, y - 16), name, fill=(40, 60, 90), font=f)
 
-    bg.save(out_path, "PNG", optimize=True)
+    base.save(out_path, "PNG", optimize=True)
 
 
 def build_skeleton(pts: dict, img_size) -> dict:

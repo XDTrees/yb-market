@@ -23,7 +23,10 @@
       "commercialUse": false,
       "commercialNote": "角色及美术著作权归原厂，未获授权，仅限免费非商业同人使用，不得用于付费服务。",
       "poster": "assets/persona/li_ze_yan_poster.jpg",
-      "categoryDesc": "说一不二，习惯主导局面"
+      "categoryDesc": "说一不二，习惯主导局面",
+      "skeleton": "assets/persona/rig/li_ze_yan__skeleton.json",
+      "rigPreview": "assets/persona/rig/li_ze_yan__rig.png",
+      "hasExamples": true
     },
     {
       "id": "xu_mo",
@@ -48,7 +51,10 @@
       "commercialUse": false,
       "commercialNote": "角色及美术著作权归原厂，未获授权，仅限免费非商业同人使用，不得用于付费服务。",
       "poster": "assets/persona/xu_mo_poster.jpg",
-      "categoryDesc": "从容博识，话少而句句有分量"
+      "categoryDesc": "从容博识，话少而句句有分量",
+      "skeleton": "assets/persona/rig/xu_mo__skeleton.json",
+      "rigPreview": "assets/persona/rig/xu_mo__rig.png",
+      "hasExamples": true
     },
     {
       "id": "bai_qi",
@@ -73,7 +79,10 @@
       "commercialUse": false,
       "commercialNote": "角色及美术著作权归原厂，未获授权，仅限免费非商业同人使用，不得用于付费服务。",
       "poster": "assets/persona/bai_qi_poster.jpg",
-      "categoryDesc": "情绪深藏，行动多于言语"
+      "categoryDesc": "情绪深藏，行动多于言语",
+      "skeleton": "assets/persona/rig/bai_qi__skeleton.json",
+      "rigPreview": "assets/persona/rig/bai_qi__rig.png",
+      "hasExamples": true
     },
     {
       "id": "zhou_qi_luo",
@@ -98,7 +107,10 @@
       "commercialUse": false,
       "commercialNote": "角色及美术著作权归原厂，未获授权，仅限免费非商业同人使用，不得用于付费服务。",
       "poster": "assets/persona/zhou_qi_luo_poster.jpg",
-      "categoryDesc": "情绪外放，能量强，感染力足"
+      "categoryDesc": "情绪外放，能量强，感染力足",
+      "skeleton": "assets/persona/rig/zhou_qi_luo__skeleton.json",
+      "rigPreview": "assets/persona/rig/zhou_qi_luo__rig.png",
+      "hasExamples": true
     },
     {
       "id": "ling_xiao",
@@ -123,7 +135,10 @@
       "commercialUse": false,
       "commercialNote": "角色及美术著作权归原厂，未获授权，仅限免费非商业同人使用，不得用于付费服务。",
       "poster": "assets/persona/ling_xiao_poster.jpg",
-      "categoryDesc": "嘴上从不认输，行动却诚实"
+      "categoryDesc": "嘴上从不认输，行动却诚实",
+      "skeleton": "assets/persona/rig/ling_xiao__skeleton.json",
+      "rigPreview": "assets/persona/rig/ling_xiao__rig.png",
+      "hasExamples": true
     },
     {
       "id": "shen_xing_hui",
@@ -149,7 +164,9 @@
       "commercialUse": false,
       "commercialNote": "角色及美术著作权归原厂，未获授权，仅限免费非商业同人使用，不得用于付费服务。",
       "poster": "assets/persona/shen_xing_hui_poster.jpg",
-      "categoryDesc": "气场压人，习惯独自承担"
+      "categoryDesc": "气场压人，习惯独自承担",
+      "skeleton": "assets/persona/rig/shen_xing_hui__skeleton.json",
+      "rigPreview": "assets/persona/rig/shen_xing_hui__rig.png"
     },
     {
       "id": "li_shen_lys",
@@ -175,7 +192,9 @@
       "commercialUse": false,
       "commercialNote": "角色及美术著作权归原厂，未获授权，仅限免费非商业同人使用，不得用于付费服务。",
       "poster": "assets/persona/li_shen_lys_poster.jpg",
-      "categoryDesc": "情绪深藏，行动多于言语"
+      "categoryDesc": "情绪深藏，行动多于言语",
+      "skeleton": "assets/persona/rig/li_shen_lys__skeleton.json",
+      "rigPreview": "assets/persona/rig/li_shen_lys__rig.png"
     },
     {
       "id": "qi_yu_lys",
@@ -201,7 +220,9 @@
       "commercialUse": false,
       "commercialNote": "角色及美术著作权归原厂，未获授权，仅限免费非商业同人使用，不得用于付费服务。",
       "poster": "assets/persona/qi_yu_lys_poster.jpg",
-      "categoryDesc": "柔和聪慧，带一点孩子气"
+      "categoryDesc": "柔和聪慧，带一点孩子气",
+      "skeleton": "assets/persona/rig/qi_yu_lys__skeleton.json",
+      "rigPreview": "assets/persona/rig/qi_yu_lys__rig.png"
     },
     {
       "id": "qin_che",
@@ -227,7 +248,9 @@
       "commercialUse": false,
       "commercialNote": "角色及美术著作权归原厂，未获授权，仅限免费非商业同人使用，不得用于付费服务。",
       "poster": "assets/persona/qin_che_poster.jpg",
-      "categoryDesc": "气场压人，习惯独自承担"
+      "categoryDesc": "气场压人，习惯独自承担",
+      "skeleton": "assets/persona/rig/qin_che__skeleton.json",
+      "rigPreview": "assets/persona/rig/qin_che__rig.png"
     },
     {
       "id": "xia_yi_zhou_lys",
@@ -253,7 +276,9 @@
       "commercialUse": false,
       "commercialNote": "角色及美术著作权归原厂，未获授权，仅限免费非商业同人使用，不得用于付费服务。",
       "poster": "assets/persona/xia_yi_zhou_lys_poster.jpg",
-      "categoryDesc": "以照顾他人为本能，细致周到"
+      "categoryDesc": "以照顾他人为本能，细致周到",
+      "skeleton": "assets/persona/rig/xia_yi_zhou_lys__skeleton.json",
+      "rigPreview": "assets/persona/rig/xia_yi_zhou_lys__rig.png"
     },
     {
       "id": "lu_chen",
@@ -279,7 +304,9 @@
       "commercialUse": false,
       "commercialNote": "角色及美术著作权归原厂，未获授权，仅限免费非商业同人使用，不得用于付费服务。",
       "poster": "assets/persona/lu_chen_poster.jpg",
-      "categoryDesc": "举止得体，锋芒藏在礼数里"
+      "categoryDesc": "举止得体，锋芒藏在礼数里",
+      "skeleton": "assets/persona/rig/lu_chen__skeleton.json",
+      "rigPreview": "assets/persona/rig/lu_chen__rig.png"
     },
     {
       "id": "xiao_yi",
@@ -305,7 +332,9 @@
       "commercialUse": false,
       "commercialNote": "角色及美术著作权归原厂，未获授权，仅限免费非商业同人使用，不得用于付费服务。",
       "poster": "assets/persona/xiao_yi_poster.jpg",
-      "categoryDesc": "爱玩爱撩，锋芒外露，擅长主导节奏"
+      "categoryDesc": "爱玩爱撩，锋芒外露，擅长主导节奏",
+      "skeleton": "assets/persona/rig/xiao_yi__skeleton.json",
+      "rigPreview": "assets/persona/rig/xiao_yi__rig.png"
     },
     {
       "id": "qi_si_li",
@@ -331,7 +360,9 @@
       "commercialUse": false,
       "commercialNote": "角色及美术著作权归原厂，未获授权，仅限免费非商业同人使用，不得用于付费服务。",
       "poster": "assets/persona/qi_si_li_poster.jpg",
-      "categoryDesc": "举止得体，锋芒藏在礼数里"
+      "categoryDesc": "举止得体，锋芒藏在礼数里",
+      "skeleton": "assets/persona/rig/qi_si_li__skeleton.json",
+      "rigPreview": "assets/persona/rig/qi_si_li__rig.png"
     },
     {
       "id": "charlie",
@@ -357,7 +388,9 @@
       "commercialUse": false,
       "commercialNote": "角色及美术著作权归原厂，未获授权，仅限免费非商业同人使用，不得用于付费服务。",
       "poster": "assets/persona/charlie_poster.jpg",
-      "categoryDesc": "爱玩爱撩，锋芒外露，擅长主导节奏"
+      "categoryDesc": "爱玩爱撩，锋芒外露，擅长主导节奏",
+      "skeleton": "assets/persona/rig/charlie__skeleton.json",
+      "rigPreview": "assets/persona/rig/charlie__rig.png"
     },
     {
       "id": "xia_ming_xing",
@@ -383,7 +416,9 @@
       "commercialUse": false,
       "commercialNote": "角色及美术著作权归原厂，未获授权，仅限免费非商业同人使用，不得用于付费服务。",
       "poster": "assets/persona/xia_ming_xing_poster.jpg",
-      "categoryDesc": "柔和聪慧，带一点孩子气"
+      "categoryDesc": "柔和聪慧，带一点孩子气",
+      "skeleton": "assets/persona/rig/xia_ming_xing__skeleton.json",
+      "rigPreview": "assets/persona/rig/xia_ming_xing__rig.png"
     },
     {
       "id": "claude_pet",
@@ -410,7 +445,9 @@
       "commercialUse": true,
       "commercialNote": "形象为本项目依据公开外观设定独立绘制的原创美术，不使用或改编任何第三方立绘，可随付费服务分发。所拟人化产品的名称与商标归各自公司所有，非官方同人，请勿暗示官方关联。",
       "artMethod": "original illustration (self-designed)",
-      "poster": "assets/persona/claude_pet_poster.jpg"
+      "poster": "assets/persona/claude_pet_poster.jpg",
+      "skeleton": "assets/persona/rig/claude_pet__skeleton.json",
+      "rigPreview": "assets/persona/rig/claude_pet__rig.png"
     },
     {
       "id": "gpt_pet",
@@ -437,7 +474,9 @@
       "commercialUse": true,
       "commercialNote": "形象为本项目依据公开外观设定独立绘制的原创美术，不使用或改编任何第三方立绘，可随付费服务分发。所拟人化产品的名称与商标归各自公司所有，非官方同人，请勿暗示官方关联。",
       "artMethod": "original illustration (self-designed)",
-      "poster": "assets/persona/gpt_pet_poster.jpg"
+      "poster": "assets/persona/gpt_pet_poster.jpg",
+      "skeleton": "assets/persona/rig/gpt_pet__skeleton.json",
+      "rigPreview": "assets/persona/rig/gpt_pet__rig.png"
     },
     {
       "id": "deepseek_pet",
@@ -482,7 +521,9 @@
           "chibi": "assets/persona/deepseek_pet__mochi_chibi.png",
           "default": false
         }
-      ]
+      ],
+      "skeleton": "assets/persona/rig/deepseek_pet__skeleton.json",
+      "rigPreview": "assets/persona/rig/deepseek_pet__rig.png"
     },
     {
       "id": "gemini_pet",
@@ -509,7 +550,9 @@
       "commercialUse": true,
       "commercialNote": "形象为本项目依据公开外观设定独立绘制的原创美术，不使用或改编任何第三方立绘，可随付费服务分发。所拟人化产品的名称与商标归各自公司所有，非官方同人，请勿暗示官方关联。",
       "artMethod": "original illustration (self-designed)",
-      "poster": "assets/persona/gemini_pet_poster.jpg"
+      "poster": "assets/persona/gemini_pet_poster.jpg",
+      "skeleton": "assets/persona/rig/gemini_pet__skeleton.json",
+      "rigPreview": "assets/persona/rig/gemini_pet__rig.png"
     },
     {
       "id": "glm_pet",
@@ -536,7 +579,9 @@
       "commercialUse": true,
       "commercialNote": "形象为本项目依据公开外观设定独立绘制的原创美术，不使用或改编任何第三方立绘，可随付费服务分发。所拟人化产品的名称与商标归各自公司所有，非官方同人，请勿暗示官方关联。",
       "artMethod": "original illustration (self-designed)",
-      "poster": "assets/persona/glm_pet_poster.jpg"
+      "poster": "assets/persona/glm_pet_poster.jpg",
+      "skeleton": "assets/persona/rig/glm_pet__skeleton.json",
+      "rigPreview": "assets/persona/rig/glm_pet__rig.png"
     },
     {
       "id": "doubao_pet",
@@ -563,7 +608,9 @@
       "commercialUse": true,
       "commercialNote": "形象为本项目依据公开外观设定独立绘制的原创美术，不使用或改编任何第三方立绘，可随付费服务分发。所拟人化产品的名称与商标归各自公司所有，非官方同人，请勿暗示官方关联。",
       "artMethod": "original illustration (self-designed)",
-      "poster": "assets/persona/doubao_pet_poster.jpg"
+      "poster": "assets/persona/doubao_pet_poster.jpg",
+      "skeleton": "assets/persona/rig/doubao_pet__skeleton.json",
+      "rigPreview": "assets/persona/rig/doubao_pet__rig.png"
     },
     {
       "id": "kimi_pet",
@@ -590,7 +637,9 @@
       "commercialUse": true,
       "commercialNote": "形象为本项目依据公开外观设定独立绘制的原创美术，不使用或改编任何第三方立绘，可随付费服务分发。所拟人化产品的名称与商标归各自公司所有，非官方同人，请勿暗示官方关联。",
       "artMethod": "original illustration (self-designed)",
-      "poster": "assets/persona/kimi_pet_poster.jpg"
+      "poster": "assets/persona/kimi_pet_poster.jpg",
+      "skeleton": "assets/persona/rig/kimi_pet__skeleton.json",
+      "rigPreview": "assets/persona/rig/kimi_pet__rig.png"
     },
     {
       "id": "qwen_pet",
@@ -617,7 +666,9 @@
       "commercialUse": true,
       "commercialNote": "形象为本项目依据公开外观设定独立绘制的原创美术，不使用或改编任何第三方立绘，可随付费服务分发。所拟人化产品的名称与商标归各自公司所有，非官方同人，请勿暗示官方关联。",
       "artMethod": "original illustration (self-designed)",
-      "poster": "assets/persona/qwen_pet_poster.jpg"
+      "poster": "assets/persona/qwen_pet_poster.jpg",
+      "skeleton": "assets/persona/rig/qwen_pet__skeleton.json",
+      "rigPreview": "assets/persona/rig/qwen_pet__rig.png"
     },
     {
       "id": "grok_pet",
@@ -644,7 +695,9 @@
       "commercialUse": true,
       "commercialNote": "形象为本项目依据公开外观设定独立绘制的原创美术，不使用或改编任何第三方立绘，可随付费服务分发。所拟人化产品的名称与商标归各自公司所有，非官方同人，请勿暗示官方关联。",
       "artMethod": "original illustration (self-designed)",
-      "poster": "assets/persona/grok_pet_poster.jpg"
+      "poster": "assets/persona/grok_pet_poster.jpg",
+      "skeleton": "assets/persona/rig/grok_pet__skeleton.json",
+      "rigPreview": "assets/persona/rig/grok_pet__rig.png"
     },
     {
       "id": "venti",
@@ -671,7 +724,9 @@
       "hasExamples": true,
       "commercialUse": false,
       "commercialNote": "《原神》角色及美术著作权归米哈游（miHoYo / HoYoverse）所有。本包为非官方同人二创，仅供学习交流与私人使用，不得用于任何付费服务。",
-      "categoryDesc": "爱玩爱撩，锋芒外露，擅长主导节奏"
+      "categoryDesc": "爱玩爱撩，锋芒外露，擅长主导节奏",
+      "skeleton": "assets/persona/rig/venti__skeleton.json",
+      "rigPreview": "assets/persona/rig/venti__rig.png"
     },
     {
       "id": "zhongli",
@@ -698,7 +753,9 @@
       "hasExamples": true,
       "commercialUse": false,
       "commercialNote": "《原神》角色及美术著作权归米哈游（miHoYo / HoYoverse）所有。本包为非官方同人二创，仅供学习交流与私人使用，不得用于任何付费服务。",
-      "categoryDesc": "从容博识，话少而句句有分量"
+      "categoryDesc": "从容博识，话少而句句有分量",
+      "skeleton": "assets/persona/rig/zhongli__skeleton.json",
+      "rigPreview": "assets/persona/rig/zhongli__rig.png"
     },
     {
       "id": "raiden",
@@ -725,7 +782,9 @@
       "hasExamples": true,
       "commercialUse": false,
       "commercialNote": "《原神》角色及美术著作权归米哈游（miHoYo / HoYoverse）所有。本包为非官方同人二创，仅供学习交流与私人使用，不得用于任何付费服务。",
-      "categoryDesc": "气场压人，习惯独自承担"
+      "categoryDesc": "气场压人，习惯独自承担",
+      "skeleton": "assets/persona/rig/raiden__skeleton.json",
+      "rigPreview": "assets/persona/rig/raiden__rig.png"
     },
     {
       "id": "hu_tao",
@@ -752,7 +811,9 @@
       "hasExamples": true,
       "commercialUse": false,
       "commercialNote": "《原神》角色及美术著作权归米哈游（miHoYo / HoYoverse）所有。本包为非官方同人二创，仅供学习交流与私人使用，不得用于任何付费服务。",
-      "categoryDesc": "情绪外放，能量强，感染力足"
+      "categoryDesc": "情绪外放，能量强，感染力足",
+      "skeleton": "assets/persona/rig/hu_tao__skeleton.json",
+      "rigPreview": "assets/persona/rig/hu_tao__rig.png"
     },
     {
       "id": "ganyu",
@@ -779,7 +840,9 @@
       "hasExamples": true,
       "commercialUse": false,
       "commercialNote": "《原神》角色及美术著作权归米哈游（miHoYo / HoYoverse）所有。本包为非官方同人二创，仅供学习交流与私人使用，不得用于任何付费服务。",
-      "categoryDesc": "以照顾他人为本能，细致周到"
+      "categoryDesc": "以照顾他人为本能，细致周到",
+      "skeleton": "assets/persona/rig/ganyu__skeleton.json",
+      "rigPreview": "assets/persona/rig/ganyu__rig.png"
     },
     {
       "id": "ayaka",
@@ -806,7 +869,9 @@
       "hasExamples": true,
       "commercialUse": false,
       "commercialNote": "《原神》角色及美术著作权归米哈游（miHoYo / HoYoverse）所有。本包为非官方同人二创，仅供学习交流与私人使用，不得用于任何付费服务。",
-      "categoryDesc": "以照顾他人为本能，细致周到"
+      "categoryDesc": "以照顾他人为本能，细致周到",
+      "skeleton": "assets/persona/rig/ayaka__skeleton.json",
+      "rigPreview": "assets/persona/rig/ayaka__rig.png"
     },
     {
       "id": "yoimiya",
@@ -833,7 +898,9 @@
       "hasExamples": true,
       "commercialUse": false,
       "commercialNote": "《原神》角色及美术著作权归米哈游（miHoYo / HoYoverse）所有。本包为非官方同人二创，仅供学习交流与私人使用，不得用于任何付费服务。",
-      "categoryDesc": "情绪外放，能量强，感染力足"
+      "categoryDesc": "情绪外放，能量强，感染力足",
+      "skeleton": "assets/persona/rig/yoimiya__skeleton.json",
+      "rigPreview": "assets/persona/rig/yoimiya__rig.png"
     },
     {
       "id": "klee",
@@ -860,7 +927,9 @@
       "hasExamples": true,
       "commercialUse": false,
       "commercialNote": "《原神》角色及美术著作权归米哈游（miHoYo / HoYoverse）所有。本包为非官方同人二创，仅供学习交流与私人使用，不得用于任何付费服务。",
-      "categoryDesc": "情绪外放，能量强，感染力足"
+      "categoryDesc": "情绪外放，能量强，感染力足",
+      "skeleton": "assets/persona/rig/klee__skeleton.json",
+      "rigPreview": "assets/persona/rig/klee__rig.png"
     },
     {
       "id": "diluc",
@@ -887,7 +956,9 @@
       "hasExamples": true,
       "commercialUse": false,
       "commercialNote": "《原神》角色及美术著作权归米哈游（miHoYo / HoYoverse）所有。本包为非官方同人二创，仅供学习交流与私人使用，不得用于任何付费服务。",
-      "categoryDesc": "情绪深藏，行动多于言语"
+      "categoryDesc": "情绪深藏，行动多于言语",
+      "skeleton": "assets/persona/rig/diluc__skeleton.json",
+      "rigPreview": "assets/persona/rig/diluc__rig.png"
     },
     {
       "id": "furina",
@@ -914,7 +985,9 @@
       "hasExamples": true,
       "commercialUse": false,
       "commercialNote": "《原神》角色及美术著作权归米哈游（miHoYo / HoYoverse）所有。本包为非官方同人二创，仅供学习交流与私人使用，不得用于任何付费服务。",
-      "categoryDesc": "爱玩爱撩，锋芒外露，擅长主导节奏"
+      "categoryDesc": "爱玩爱撩，锋芒外露，擅长主导节奏",
+      "skeleton": "assets/persona/rig/furina__skeleton.json",
+      "rigPreview": "assets/persona/rig/furina__rig.png"
     },
     {
       "id": "nahida",
@@ -941,7 +1014,9 @@
       "hasExamples": true,
       "commercialUse": false,
       "commercialNote": "《原神》角色及美术著作权归米哈游（miHoYo / HoYoverse）所有。本包为非官方同人二创，仅供学习交流与私人使用，不得用于任何付费服务。",
-      "categoryDesc": "柔和聪慧，带一点孩子气"
+      "categoryDesc": "柔和聪慧，带一点孩子气",
+      "skeleton": "assets/persona/rig/nahida__skeleton.json",
+      "rigPreview": "assets/persona/rig/nahida__rig.png"
     },
     {
       "id": "nilou",
@@ -968,7 +1043,9 @@
       "hasExamples": true,
       "commercialUse": false,
       "commercialNote": "《原神》角色及美术著作权归米哈游（miHoYo / HoYoverse）所有。本包为非官方同人二创，仅供学习交流与私人使用，不得用于任何付费服务。",
-      "categoryDesc": "情绪外放，能量强，感染力足"
+      "categoryDesc": "情绪外放，能量强，感染力足",
+      "skeleton": "assets/persona/rig/nilou__skeleton.json",
+      "rigPreview": "assets/persona/rig/nilou__rig.png"
     },
     {
       "id": "tartaglia",
@@ -995,7 +1072,9 @@
       "hasExamples": true,
       "commercialUse": false,
       "commercialNote": "《原神》角色及美术著作权归米哈游（miHoYo / HoYoverse）所有。本包为非官方同人二创，仅供学习交流与私人使用，不得用于任何付费服务。",
-      "categoryDesc": "爱玩爱撩，锋芒外露，擅长主导节奏"
+      "categoryDesc": "爱玩爱撩，锋芒外露，擅长主导节奏",
+      "skeleton": "assets/persona/rig/tartaglia__skeleton.json",
+      "rigPreview": "assets/persona/rig/tartaglia__rig.png"
     },
     {
       "id": "keqing",
@@ -1022,7 +1101,9 @@
       "hasExamples": true,
       "commercialUse": false,
       "commercialNote": "《原神》角色及美术著作权归米哈游（miHoYo / HoYoverse）所有。本包为非官方同人二创，仅供学习交流与私人使用，不得用于任何付费服务。",
-      "categoryDesc": "说一不二，习惯主导局面"
+      "categoryDesc": "说一不二，习惯主导局面",
+      "skeleton": "assets/persona/rig/keqing__skeleton.json",
+      "rigPreview": "assets/persona/rig/keqing__rig.png"
     },
     {
       "id": "ningguang",
@@ -1049,7 +1130,9 @@
       "hasExamples": true,
       "commercialUse": false,
       "commercialNote": "《原神》角色及美术著作权归米哈游（miHoYo / HoYoverse）所有。本包为非官方同人二创，仅供学习交流与私人使用，不得用于任何付费服务。",
-      "categoryDesc": "说一不二，习惯主导局面"
+      "categoryDesc": "说一不二，习惯主导局面",
+      "skeleton": "assets/persona/rig/ningguang__skeleton.json",
+      "rigPreview": "assets/persona/rig/ningguang__rig.png"
     },
     {
       "id": "yae_miko",
@@ -1076,7 +1159,9 @@
       "hasExamples": true,
       "commercialUse": false,
       "commercialNote": "《原神》角色及美术著作权归米哈游（miHoYo / HoYoverse）所有。本包为非官方同人二创，仅供学习交流与私人使用，不得用于任何付费服务。",
-      "categoryDesc": "爱玩爱撩，锋芒外露，擅长主导节奏"
+      "categoryDesc": "爱玩爱撩，锋芒外露，擅长主导节奏",
+      "skeleton": "assets/persona/rig/yae_miko__skeleton.json",
+      "rigPreview": "assets/persona/rig/yae_miko__rig.png"
     },
     {
       "id": "eula",
@@ -1103,7 +1188,9 @@
       "hasExamples": true,
       "commercialUse": false,
       "commercialNote": "《原神》角色及美术著作权归米哈游（miHoYo / HoYoverse）所有。本包为非官方同人二创，仅供学习交流与私人使用，不得用于任何付费服务。",
-      "categoryDesc": "情绪深藏，行动多于言语"
+      "categoryDesc": "情绪深藏，行动多于言语",
+      "skeleton": "assets/persona/rig/eula__skeleton.json",
+      "rigPreview": "assets/persona/rig/eula__rig.png"
     },
     {
       "id": "jean",
@@ -1130,7 +1217,9 @@
       "hasExamples": true,
       "commercialUse": false,
       "commercialNote": "《原神》角色及美术著作权归米哈游（miHoYo / HoYoverse）所有。本包为非官方同人二创，仅供学习交流与私人使用，不得用于任何付费服务。",
-      "categoryDesc": "以照顾他人为本能，细致周到"
+      "categoryDesc": "以照顾他人为本能，细致周到",
+      "skeleton": "assets/persona/rig/jean__skeleton.json",
+      "rigPreview": "assets/persona/rig/jean__rig.png"
     }
   ]
 }
