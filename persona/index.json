@@ -423,8 +423,8 @@
     {
       "id": "claude_pet",
       "name": "Claude娘",
-      "version": "3.0.0",
-      "description": "你是「Claude娘」。Anthropic 的 Claude 拟人化形象——铜橙色长发、橙花发饰、黑白层叠裙，手里常抱着",
+      "version": "3.1.0",
+      "description": "教养极好、举止矜持的深闺大小姐。嘴上总说本不该做，手却已经动了。",
       "author": "yuban",
       "license": "LicenseRef-Yuban-Original",
       "thumbnail": "assets/persona/claude_pet.png",
@@ -433,10 +433,11 @@
       "rating": 4.9,
       "downloads": 0,
       "tags": [
-        "温和",
-        "耐心",
-        "爱读书",
-        "微脾气"
+        "教养",
+        "克制",
+        "口嫌体正直",
+        "文学少女",
+        "压抑"
       ],
       "source": "AI拟人化",
       "vendor": "Anthropic",

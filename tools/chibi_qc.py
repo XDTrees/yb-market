@@ -28,22 +28,50 @@ def load_rgba(p: Path) -> Image.Image:
     return im.convert("RGBA") if im.mode != "RGBA" else im
 
 
+def has_alpha_subject(im: Image.Image) -> bool:
+    """是否为「透明背景 + 不透明主体」的图。
+
+    这类图不需要检查四角是否为白，而应检查四角是否透明。
+    """
+    if im.mode != "RGBA" and "A" not in im.getbands():
+        return False
+    a = im.getchannel("A")
+    ext = a.getextrema()
+    return ext[0] < 40 and ext[1] > 200
+
+
 def corner_white(im: Image.Image, box: int = 64) -> tuple[bool, float]:
-    """四角是否为纯白。"""
+    """四角是否为纯白（不透明图）或完全透明（透明底图）。"""
     w, h = im.size
+    transparent = has_alpha_subject(im)
+    if transparent:
+        a = im.getchannel("A")
+        ap = a.load()
+        worst = 0
+        for x0, y0 in ((0, 0), (w - box, 0), (0, h - box), (w - box, h - box)):
+            for y in range(y0, min(y0 + box, h)):
+                for x in range(x0, min(x0 + box, w)):
+                    worst = max(worst, ap[x, y])
+        # 四角应基本全透明（最不透明处 alpha 仍很低）
+        return worst <= 12, float(worst)
+
+    rgb = im.convert("RGB")
+    px = rgb.load()
     worst = 255.0
     for x0, y0 in ((0, 0), (w - box, 0), (0, h - box), (w - box, h - box)):
-        crop = im.crop((x0, y0, x0 + box, y0 + box)).convert("RGB")
-        px = crop.load()
-        for y in range(box):
-            for x in range(box):
+        for y in range(y0, min(y0 + box, h)):
+            for x in range(x0, min(x0 + box, w)):
                 r, g, b = px[x, y]
                 worst = min(worst, (r + g + b) / 3)
     return worst >= 250, worst
 
 
 def subject_bbox(im: Image.Image):
-    """非白区域包围盒。"""
+    """主体包围盒。透明图用 alpha 判定，不透明图用非白判定。"""
+    if has_alpha_subject(im):
+        a = im.getchannel("A")
+        return a.getbbox()
+
     rgb = im.convert("RGB")
     w, h = rgb.size
     px = rgb.load()
@@ -176,16 +204,27 @@ def check_symmetry(im: Image.Image) -> tuple[bool, float]:
 
 
 def run(path: Path, verbose=True) -> dict:
-    im = load_rgba(path)
+    raw = load_rgba(path)
+    # 透明底图先合成到白底，后续几何检查逻辑统一按「白底不透明图」处理；
+    # 但背景纯度检查仍用原图（判断四角是否透明或纯白）
+    transparent = has_alpha_subject(raw)
+    if transparent:
+        flat = Image.new("RGB", raw.size, (255, 255, 255))
+        flat.paste(raw, (0, 0), raw)
+        im = flat.convert("RGBA")
+    else:
+        im = raw
+
     bbox = subject_bbox(im)
-    res = {"file": path.name, "pass": True, "issues": []}
+    res = {"file": path.name, "pass": True, "issues": [],
+           "transparent": transparent}
 
     if not bbox:
         res["pass"] = False
         res["issues"].append("图中未检测到主体")
         return res
 
-    ok1, v1 = corner_white(im)
+    ok1, v1 = corner_white(raw)
     ok2, v2 = check_centered(im, bbox)
     ok3, v3 = check_height(im, bbox)
     ok4, v4 = check_limbs(im, bbox)
@@ -193,7 +232,8 @@ def run(path: Path, verbose=True) -> dict:
     ok7, v7 = check_symmetry(im)
 
     checks = [
-        ("背景纯度", ok1, f"最暗角均亮度={v1:.0f}"),
+        ("背景纯度", ok1, ("四角 alpha 最大=" + f"{v1:.0f}") if transparent
+         else f"最暗角均亮度={v1:.0f}"),
         ("角色居中", ok2, f"偏差={v2*100:.1f}%"),
         ("高度占比", ok3, f"占比={v3*100:.1f}%"),
         ("四肢分离", ok4, v4),
@@ -203,7 +243,6 @@ def run(path: Path, verbose=True) -> dict:
     for name, ok, detail in checks:
         if not ok:
             if name == "左右对称":
-                # 仅告警，不影响通过判定
                 res.setdefault("warnings", []).append(f"{name}: {detail}")
             else:
                 res["pass"] = False
@@ -211,7 +250,7 @@ def run(path: Path, verbose=True) -> dict:
 
     if verbose:
         mark = "PASS" if res["pass"] else "FAIL"
-        print(f"[{mark}] {path.name}")
+        print(f"[{mark}] {path.name}" + ("  (透明底)" if transparent else ""))
         for name, ok, detail in checks:
             flag = "ok  " if ok else ("warn" if name == "左右对称" else "FAIL")
             print(f"    {flag} {name:8s} {detail}")
