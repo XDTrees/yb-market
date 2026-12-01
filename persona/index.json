@@ -448,12 +448,13 @@
       "artMethod": "original illustration (self-designed)",
       "poster": "assets/persona/claude_pet_poster.jpg",
       "skeleton": "assets/persona/rig/claude_pet__skeleton.json",
-      "rigPreview": "assets/persona/rig/claude_pet__rig.png"
+      "rigPreview": "assets/persona/rig/claude_pet__rig.png",
+      "chibiForm": "humanized"
     },
     {
       "id": "gpt_pet",
       "name": "GPT娘",
-      "version": "3.3.0",
+      "version": "4.1.0",
       "description": "白色龙娘，众 AI 姬中最年长的一位。话极少，每句都算数。",
       "author": "yuban",
       "license": "LicenseRef-Yuban-Original",
@@ -477,12 +478,13 @@
       "artMethod": "original illustration (self-designed)",
       "poster": "assets/persona/gpt_pet_poster.jpg",
       "skeleton": "assets/persona/rig/gpt_pet__skeleton.json",
-      "rigPreview": "assets/persona/rig/gpt_pet__rig.png"
+      "rigPreview": "assets/persona/rig/gpt_pet__rig.png",
+      "chibiForm": "humanized"
     },
     {
       "id": "deepseek_pet",
       "name": "DeepSeek娘",
-      "version": "4.0.0",
+      "version": "4.1.0",
       "description": "你是「DeepSeek娘」。DeepSeek 的拟人化形象——深蓝色双马尾、蓝白女仆装、身后一条鲸尾，社区叫她「大肥鱼」",
       "author": "yuban",
       "license": "CC-BY-NC-SA-4.0",
@@ -525,12 +527,13 @@
         }
       ],
       "skeleton": "assets/persona/rig/deepseek_pet__skeleton.json",
-      "rigPreview": "assets/persona/rig/deepseek_pet__rig.png"
+      "rigPreview": "assets/persona/rig/deepseek_pet__rig.png",
+      "chibiForm": "humanized"
     },
     {
       "id": "gemini_pet",
       "name": "Gemini娘",
-      "version": "4.0.0",
+      "version": "4.1.0",
       "description": "你是「Gemini娘」。Google Gemini 的拟人化形象——紫色长发、一对猫耳、异色瞳，头上别着四芒星发饰，身后",
       "author": "yuban",
       "license": "CC-BY-NC-SA-4.0",
@@ -555,12 +558,13 @@
       "artMethod": "img2img from CrossPet key art",
       "poster": "assets/persona/gemini_pet_poster.jpg",
       "skeleton": "assets/persona/rig/gemini_pet__skeleton.json",
-      "rigPreview": "assets/persona/rig/gemini_pet__rig.png"
+      "rigPreview": "assets/persona/rig/gemini_pet__rig.png",
+      "chibiForm": "humanized"
     },
     {
       "id": "glm_pet",
       "name": "GLM娘",
-      "version": "4.0.0",
+      "version": "4.1.0",
       "description": "你是「GLM娘」。智谱 AI 的 GLM 拟人化形象——黑发、狐狸耳朵、女仆装，身后一条蓬松的狐尾。",
       "author": "yuban",
       "license": "CC-BY-NC-SA-4.0",
@@ -585,36 +589,38 @@
       "artMethod": "img2img from CrossPet key art",
       "poster": "assets/persona/glm_pet_poster.jpg",
       "skeleton": "assets/persona/rig/glm_pet__skeleton.json",
-      "rigPreview": "assets/persona/rig/glm_pet__rig.png"
+      "rigPreview": "assets/persona/rig/glm_pet__rig.png",
+      "chibiForm": "humanized"
     },
     {
       "id": "doubao_pet",
       "name": "豆包娘",
-      "version": "4.0.0",
+      "version": "5.0.0",
       "description": "你是「豆包娘」。字节跳动豆包的拟人化形象——紫发双马尾，总是抱着一个白色头套。",
       "author": "yuban",
-      "license": "CC-BY-NC-SA-4.0",
+      "license": "LicenseRef-Yuban-Original",
       "thumbnail": "assets/persona/doubao_pet.png",
       "file": "doubao_pet.ybrg",
       "category": "AI拟人化",
       "rating": 4.9,
       "downloads": 0,
       "tags": [
-        "蓝紫渐变双马尾",
-        "青色发圈",
-        "抱头套",
-        "白紫科技感装束"
+        "天然呆",
+        "老好人",
+        "元气",
+        "条理清晰"
       ],
       "source": "AI拟人化",
       "vendor": "字节跳动",
       "chibi": "assets/persona/doubao_pet_chibi.png",
       "hasExamples": true,
       "commercialUse": false,
-      "commercialNote": "角色形象以 CrossPet（https://github.com/lokicorvus/crosspet）的立绘为参考图生图改编，属其衍生作品，遵循 CC BY-NC-SA 4.0：须署名、不得商用、衍生作品须以相同协议共享。原作者：CrossPet（lokicorvus）、B 站 ZipZipPipe 及社区二创。所拟人化产品的名称与商标归各自公司所有，本项目为非官方同人。",
-      "artMethod": "img2img from CrossPet key art",
+      "commercialNote": "角色形象参考豆包官方 App 图标（深棕妹妹头 + 红围巾）与公开设定（8月17日 / 妹妹头 / 天然呆 / 老好人 / 一本正经地胡说八道）重新绘制。豆包名称与图标为字节跳动品牌资产，本包为非官方同人作品，仅限非商业使用。",
+      "artMethod": "original illustration based on official icon",
       "poster": "assets/persona/doubao_pet_poster.jpg",
       "skeleton": "assets/persona/rig/doubao_pet__skeleton.json",
-      "rigPreview": "assets/persona/rig/doubao_pet__rig.png"
+      "rigPreview": "assets/persona/rig/doubao_pet__rig.png",
+      "chibiForm": "humanized"
     },
     {
       "id": "kimi_pet",
@@ -643,7 +649,8 @@
       "artMethod": "original illustration (self-designed)",
       "poster": "assets/persona/kimi_pet_poster.jpg",
       "skeleton": "assets/persona/rig/kimi_pet__skeleton.json",
-      "rigPreview": "assets/persona/rig/kimi_pet__rig.png"
+      "rigPreview": "assets/persona/rig/kimi_pet__rig.png",
+      "chibiForm": "humanized"
     },
     {
       "id": "qwen_pet",
@@ -673,12 +680,13 @@
       "artMethod": "img2img from CrossPet key art",
       "poster": "assets/persona/qwen_pet_poster.jpg",
       "skeleton": "assets/persona/rig/qwen_pet__skeleton.json",
-      "rigPreview": "assets/persona/rig/qwen_pet__rig.png"
+      "rigPreview": "assets/persona/rig/qwen_pet__rig.png",
+      "chibiForm": "humanized"
     },
     {
       "id": "grok_pet",
       "name": "Grok娘",
-      "version": "4.0.0",
+      "version": "4.1.0",
       "description": "你是「Grok娘」。xAI 的 Grok 拟人化形象——白色卷发，头戴小皇冠，一对小恶魔角，哥特风黑裙。",
       "author": "yuban",
       "license": "CC-BY-NC-SA-4.0",
@@ -703,7 +711,8 @@
       "artMethod": "img2img from CrossPet key art",
       "poster": "assets/persona/grok_pet_poster.jpg",
       "skeleton": "assets/persona/rig/grok_pet__skeleton.json",
-      "rigPreview": "assets/persona/rig/grok_pet__rig.png"
+      "rigPreview": "assets/persona/rig/grok_pet__rig.png",
+      "chibiForm": "humanized"
     },
     {
       "id": "venti",

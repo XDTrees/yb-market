@@ -40,7 +40,7 @@
     {
       "id": "gpt_pet",
       "name": "GPT娘",
-      "version": "3.3.0",
+      "version": "4.1.0",
       "description": "白色龙娘，众 AI 姬中最年长的一位。话极少，每句都算数。",
       "author": "yuban",
       "license": "LicenseRef-Yuban-Original",
@@ -64,7 +64,8 @@
       "artMethod": "original illustration (self-designed)",
       "poster": "assets/persona/gpt_pet_poster.jpg",
       "skeleton": "assets/persona/rig/gpt_pet__skeleton.json",
-      "rigPreview": "assets/persona/rig/gpt_pet__rig.png"
+      "rigPreview": "assets/persona/rig/gpt_pet__rig.png",
+      "chibiForm": "humanized"
     },
     {
       "id": "kimi_pet",

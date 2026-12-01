@@ -41,12 +41,18 @@
 
 **作品分布**：恋与制作人 5 · 恋与深空 5 · 光与夜之恋 5 · 原神 18 · AI 拟人化 9
 
-**AI 娘授权分两种**：
+**AI 娘授权分三种**：
 
 | 授权 | 角色 | 可商用 |
 | --- | --- | --- |
-| `LicenseRef-Yuban-Original` | Claude娘、GPT娘、Kimi娘 | ✅（依据文字设定自绘） |
-| `CC-BY-NC-SA-4.0` | DeepSeek娘、Gemini娘、GLM娘、豆包娘、千问娘、Grok娘 | ❌（以 CrossPet 立绘为参考的衍生作品） |
+| `LicenseRef-Yuban-Original`（按文字设定自绘） | Claude娘、GPT娘、Kimi娘 | ✅ |
+| `LicenseRef-Yuban-Original`（按官方图标自绘） | 豆包娘 | ❌（豆包图标为字节跳动品牌资产） |
+| `CC-BY-NC-SA-4.0`（CrossPet 立绘衍生） | DeepSeek娘、Gemini娘、GLM娘、千问娘、Grok娘 | ❌ |
+
+> **海报与小人形态不同**：海报（`_poster.jpg`）保留角色的元素特征
+> ——鲸鱼鳍耳、猫耳、狐尾、龙角等；小人（`_chibi.png`）全部**化形为人形**，
+> 不含任何兽耳、尾巴、角、眼罩，便于家园系统与桌宠使用。
+> 索引中 `chibiForm: "humanized"` 标记此项。
 
 ![九位 AI 娘](docs/images/ai-girls.jpg)
 
