@@ -1,7 +1,7 @@
 {
   "format": "yuban-skeleton-v1",
   "imageSize": {
-    "w": 386,
+    "w": 343,
     "h": 512
   },
   "coordinateSystem": "normalized-0-1, origin top-left",
@@ -10,113 +10,113 @@
     {
       "name": "root",
       "parent": null,
-      "x": 0.4987,
-      "y": 0.9961,
+      "x": 0.4985,
+      "y": 0.998,
       "length": 0
     },
     {
       "name": "hip",
       "parent": "root",
-      "x": 0.4987,
-      "y": 0.6855,
+      "x": 0.4985,
+      "y": 0.6875,
       "length": 0
     },
     {
       "name": "spine",
       "parent": "hip",
-      "x": 0.4987,
+      "x": 0.4985,
       "y": 0.627,
       "length": 0
     },
     {
       "name": "chest",
       "parent": "spine",
-      "x": 0.4987,
+      "x": 0.4985,
       "y": 0.5625,
       "length": 0
     },
     {
       "name": "neck",
       "parent": "chest",
-      "x": 0.4987,
+      "x": 0.4985,
       "y": 0.498,
       "length": 0
     },
     {
       "name": "head",
       "parent": "neck",
-      "x": 0.4987,
+      "x": 0.4985,
       "y": 0.2578,
       "length": 0
     },
     {
       "name": "shoulder_l",
       "parent": "chest",
-      "x": 0.3424,
-      "y": 0.5215,
+      "x": 0.3439,
+      "y": 0.5234,
       "length": 0
     },
     {
       "name": "shoulder_r",
       "parent": "chest",
-      "x": 0.6551,
-      "y": 0.5215,
+      "x": 0.6532,
+      "y": 0.5234,
       "length": 0
     },
     {
       "name": "arm_l_upper",
       "parent": "shoulder_l",
-      "x": 0.3608,
-      "y": 0.5859,
+      "x": 0.3621,
+      "y": 0.5879,
       "length": 0
     },
     {
       "name": "arm_r_upper",
       "parent": "shoulder_r",
-      "x": 0.6367,
-      "y": 0.5859,
+      "x": 0.635,
+      "y": 0.5879,
       "length": 0
     },
     {
       "name": "arm_l_lower",
       "parent": "arm_l_upper",
-      "x": 0.3791,
-      "y": 0.666,
+      "x": 0.223,
+      "y": 0.668,
       "length": 0
     },
     {
       "name": "arm_r_lower",
       "parent": "arm_r_upper",
-      "x": 0.6183,
-      "y": 0.666,
+      "x": 0.6122,
+      "y": 0.668,
       "length": 0
     },
     {
       "name": "leg_l_upper",
       "parent": "hip",
-      "x": 0.3975,
+      "x": 0.1706,
       "y": 0.707,
       "length": 0
     },
     {
       "name": "leg_r_upper",
       "parent": "hip",
-      "x": 0.5999,
+      "x": 0.7187,
       "y": 0.707,
       "length": 0
     },
     {
       "name": "leg_l_lower",
       "parent": "leg_l_upper",
-      "x": 0.4158,
-      "y": 0.8457,
+      "x": 0.344,
+      "y": 0.8477,
       "length": 0
     },
     {
       "name": "leg_r_lower",
       "parent": "leg_r_upper",
-      "x": 0.6256,
-      "y": 0.8457,
+      "x": 0.5831,
+      "y": 0.8477,
       "length": 0
     }
   ],

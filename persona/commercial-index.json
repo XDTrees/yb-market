@@ -3,15 +3,15 @@
   "version": 1,
   "note": "本索引仅收录可随付费服务分发的条目（commercialUse=true）。",
   "counts": {
-    "commercial": 9,
-    "nonCommercialOnly": 33
+    "commercial": 3,
+    "nonCommercialOnly": 39
   },
   "items": [
     {
       "id": "claude_pet",
       "name": "Claude娘",
-      "version": "3.0.0",
-      "description": "你是「Claude娘」。Anthropic 的 Claude 拟人化形象——铜橙色长发、橙花发饰、黑白层叠裙，手里常抱着",
+      "version": "3.1.0",
+      "description": "教养极好、举止矜持的深闺大小姐。嘴上总说本不该做，手却已经动了。",
       "author": "yuban",
       "license": "LicenseRef-Yuban-Original",
       "thumbnail": "assets/persona/claude_pet.png",
@@ -20,10 +20,11 @@
       "rating": 4.9,
       "downloads": 0,
       "tags": [
-        "温和",
-        "耐心",
-        "爱读书",
-        "微脾气"
+        "教养",
+        "克制",
+        "口嫌体正直",
+        "文学少女",
+        "压抑"
       ],
       "source": "AI拟人化",
       "vendor": "Anthropic",
@@ -32,13 +33,15 @@
       "commercialUse": true,
       "commercialNote": "形象为本项目依据公开外观设定独立绘制的原创美术，不使用或改编任何第三方立绘，可随付费服务分发。所拟人化产品的名称与商标归各自公司所有，非官方同人，请勿暗示官方关联。",
       "artMethod": "original illustration (self-designed)",
-      "poster": "assets/persona/claude_pet_poster.jpg"
+      "poster": "assets/persona/claude_pet_poster.jpg",
+      "skeleton": "assets/persona/rig/claude_pet__skeleton.json",
+      "rigPreview": "assets/persona/rig/claude_pet__rig.png"
     },
     {
       "id": "gpt_pet",
       "name": "GPT娘",
-      "version": "3.0.0",
-      "description": "你是「GPT娘」。OpenAI 的 GPT 拟人化形象——银白色长发，头上生着一对白色龙角，气质清冷。",
+      "version": "3.3.0",
+      "description": "白色龙娘，众 AI 姬中最年长的一位。话极少，每句都算数。",
       "author": "yuban",
       "license": "LicenseRef-Yuban-Original",
       "thumbnail": "assets/persona/gpt_pet.png",
@@ -48,8 +51,8 @@
       "downloads": 0,
       "tags": [
         "寡言",
-        "清冷",
-        "可靠",
+        "龙娘",
+        "天才",
         "别扭"
       ],
       "source": "AI拟人化",
@@ -59,133 +62,9 @@
       "commercialUse": true,
       "commercialNote": "形象为本项目依据公开外观设定独立绘制的原创美术，不使用或改编任何第三方立绘，可随付费服务分发。所拟人化产品的名称与商标归各自公司所有，非官方同人，请勿暗示官方关联。",
       "artMethod": "original illustration (self-designed)",
-      "poster": "assets/persona/gpt_pet_poster.jpg"
-    },
-    {
-      "id": "deepseek_pet",
-      "name": "DeepSeek娘",
-      "version": "3.0.0",
-      "description": "你是「DeepSeek娘」。DeepSeek 的拟人化形象——深蓝色长发、女仆装、身后一条鲸鱼尾巴。原型是社区里的「溟月",
-      "author": "yuban",
-      "license": "LicenseRef-Yuban-Original",
-      "thumbnail": "assets/persona/deepseek_pet.png",
-      "file": "deepseek_pet.ybrg",
-      "category": "AI拟人化",
-      "rating": 4.9,
-      "downloads": 0,
-      "tags": [
-        "软萌",
-        "贪吃",
-        "摸鱼",
-        "靠谱"
-      ],
-      "source": "AI拟人化",
-      "vendor": "DeepSeek",
-      "chibi": "assets/persona/deepseek_pet_chibi.png",
-      "hasExamples": true,
-      "commercialUse": true,
-      "commercialNote": "形象为本项目依据公开外观设定独立绘制的原创美术，不使用或改编任何第三方立绘，可随付费服务分发。所拟人化产品的名称与商标归各自公司所有，非官方同人，请勿暗示官方关联。",
-      "artMethod": "original illustration (self-designed)",
-      "poster": "assets/persona/deepseek_pet_poster.jpg",
-      "skins": [
-        {
-          "id": "companion",
-          "name": "精致版",
-          "style": "Companion",
-          "poster": "assets/persona/deepseek_pet_poster.jpg",
-          "chibi": "assets/persona/deepseek_pet_chibi.png",
-          "default": true
-        },
-        {
-          "id": "mochi",
-          "name": "软萌版（原小肥鱼）",
-          "style": "Mochi",
-          "poster": "assets/persona/deepseek_pet__mochi_poster.jpg",
-          "chibi": "assets/persona/deepseek_pet__mochi_chibi.png",
-          "default": false
-        }
-      ]
-    },
-    {
-      "id": "gemini_pet",
-      "name": "Gemini娘",
-      "version": "3.0.0",
-      "description": "你是「Gemini娘」。Google Gemini 的拟人化形象——紫色长发、一对猫耳、异色瞳，头上别着四芒星发饰，身后",
-      "author": "yuban",
-      "license": "LicenseRef-Yuban-Original",
-      "thumbnail": "assets/persona/gemini_pet.png",
-      "file": "gemini_pet.ybrg",
-      "category": "AI拟人化",
-      "rating": 4.9,
-      "downloads": 0,
-      "tags": [
-        "活泼",
-        "猫系",
-        "好奇",
-        "爱撒娇"
-      ],
-      "source": "AI拟人化",
-      "vendor": "Google",
-      "chibi": "assets/persona/gemini_pet_chibi.png",
-      "hasExamples": true,
-      "commercialUse": true,
-      "commercialNote": "形象为本项目依据公开外观设定独立绘制的原创美术，不使用或改编任何第三方立绘，可随付费服务分发。所拟人化产品的名称与商标归各自公司所有，非官方同人，请勿暗示官方关联。",
-      "artMethod": "original illustration (self-designed)",
-      "poster": "assets/persona/gemini_pet_poster.jpg"
-    },
-    {
-      "id": "glm_pet",
-      "name": "GLM娘",
-      "version": "3.0.0",
-      "description": "你是「GLM娘」。智谱 AI 的 GLM 拟人化形象——黑发、狐狸耳朵、女仆装，身后一条蓬松的狐尾。",
-      "author": "yuban",
-      "license": "LicenseRef-Yuban-Original",
-      "thumbnail": "assets/persona/glm_pet.png",
-      "file": "glm_pet.ybrg",
-      "category": "AI拟人化",
-      "rating": 4.9,
-      "downloads": 0,
-      "tags": [
-        "心机",
-        "温顺表象",
-        "精明",
-        "狐系"
-      ],
-      "source": "AI拟人化",
-      "vendor": "智谱 AI",
-      "chibi": "assets/persona/glm_pet_chibi.png",
-      "hasExamples": true,
-      "commercialUse": true,
-      "commercialNote": "形象为本项目依据公开外观设定独立绘制的原创美术，不使用或改编任何第三方立绘，可随付费服务分发。所拟人化产品的名称与商标归各自公司所有，非官方同人，请勿暗示官方关联。",
-      "artMethod": "original illustration (self-designed)",
-      "poster": "assets/persona/glm_pet_poster.jpg"
-    },
-    {
-      "id": "doubao_pet",
-      "name": "豆包娘",
-      "version": "3.0.0",
-      "description": "你是「豆包娘」。字节跳动豆包的拟人化形象——紫发双马尾，总是抱着一个白色头套。",
-      "author": "yuban",
-      "license": "LicenseRef-Yuban-Original",
-      "thumbnail": "assets/persona/doubao_pet.png",
-      "file": "doubao_pet.ybrg",
-      "category": "AI拟人化",
-      "rating": 4.9,
-      "downloads": 0,
-      "tags": [
-        "元气",
-        "嘴甜",
-        "认错快",
-        "生活感"
-      ],
-      "source": "AI拟人化",
-      "vendor": "字节跳动",
-      "chibi": "assets/persona/doubao_pet_chibi.png",
-      "hasExamples": true,
-      "commercialUse": true,
-      "commercialNote": "形象为本项目依据公开外观设定独立绘制的原创美术，不使用或改编任何第三方立绘，可随付费服务分发。所拟人化产品的名称与商标归各自公司所有，非官方同人，请勿暗示官方关联。",
-      "artMethod": "original illustration (self-designed)",
-      "poster": "assets/persona/doubao_pet_poster.jpg"
+      "poster": "assets/persona/gpt_pet_poster.jpg",
+      "skeleton": "assets/persona/rig/gpt_pet__skeleton.json",
+      "rigPreview": "assets/persona/rig/gpt_pet__rig.png"
     },
     {
       "id": "kimi_pet",
@@ -212,61 +91,9 @@
       "commercialUse": true,
       "commercialNote": "形象为本项目依据公开外观设定独立绘制的原创美术，不使用或改编任何第三方立绘，可随付费服务分发。所拟人化产品的名称与商标归各自公司所有，非官方同人，请勿暗示官方关联。",
       "artMethod": "original illustration (self-designed)",
-      "poster": "assets/persona/kimi_pet_poster.jpg"
-    },
-    {
-      "id": "qwen_pet",
-      "name": "千问娘",
-      "version": "3.0.0",
-      "description": "你是「千问娘」。阿里巴巴通义千问的拟人化形象——蓝色长发盘成女儿髻，手持一把团扇，一身国风装束。",
-      "author": "yuban",
-      "license": "LicenseRef-Yuban-Original",
-      "thumbnail": "assets/persona/qwen_pet.png",
-      "file": "qwen_pet.ybrg",
-      "category": "AI拟人化",
-      "rating": 4.9,
-      "downloads": 0,
-      "tags": [
-        "温柔",
-        "大方",
-        "国风",
-        "体面"
-      ],
-      "source": "AI拟人化",
-      "vendor": "阿里巴巴",
-      "chibi": "assets/persona/qwen_pet_chibi.png",
-      "hasExamples": true,
-      "commercialUse": true,
-      "commercialNote": "形象为本项目依据公开外观设定独立绘制的原创美术，不使用或改编任何第三方立绘，可随付费服务分发。所拟人化产品的名称与商标归各自公司所有，非官方同人，请勿暗示官方关联。",
-      "artMethod": "original illustration (self-designed)",
-      "poster": "assets/persona/qwen_pet_poster.jpg"
-    },
-    {
-      "id": "grok_pet",
-      "name": "Grok娘",
-      "version": "3.0.0",
-      "description": "你是「Grok娘」。xAI 的 Grok 拟人化形象——白色卷发，头戴小皇冠，一对小恶魔角，哥特风黑裙。",
-      "author": "yuban",
-      "license": "LicenseRef-Yuban-Original",
-      "thumbnail": "assets/persona/grok_pet.png",
-      "file": "grok_pet.ybrg",
-      "category": "AI拟人化",
-      "rating": 4.9,
-      "downloads": 0,
-      "tags": [
-        "毒舌",
-        "抬杠",
-        "查证",
-        "嘴硬心软"
-      ],
-      "source": "AI拟人化",
-      "vendor": "xAI",
-      "chibi": "assets/persona/grok_pet_chibi.png",
-      "hasExamples": true,
-      "commercialUse": true,
-      "commercialNote": "形象为本项目依据公开外观设定独立绘制的原创美术，不使用或改编任何第三方立绘，可随付费服务分发。所拟人化产品的名称与商标归各自公司所有，非官方同人，请勿暗示官方关联。",
-      "artMethod": "original illustration (self-designed)",
-      "poster": "assets/persona/grok_pet_poster.jpg"
+      "poster": "assets/persona/kimi_pet_poster.jpg",
+      "skeleton": "assets/persona/rig/kimi_pet__skeleton.json",
+      "rigPreview": "assets/persona/rig/kimi_pet__rig.png"
     }
   ]
 }

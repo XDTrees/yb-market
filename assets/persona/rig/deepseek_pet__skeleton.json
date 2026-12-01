@@ -1,7 +1,7 @@
 {
   "format": "yuban-skeleton-v1",
   "imageSize": {
-    "w": 369,
+    "w": 370,
     "h": 512
   },
   "coordinateSystem": "normalized-0-1, origin top-left",
@@ -66,28 +66,28 @@
     {
       "name": "arm_l_upper",
       "parent": "shoulder_l",
-      "x": 0.1545,
+      "x": 0.3612,
       "y": 0.5859,
       "length": 0
     },
     {
       "name": "arm_r_upper",
       "parent": "shoulder_r",
-      "x": 0.5881,
+      "x": 0.6361,
       "y": 0.5859,
       "length": 0
     },
     {
       "name": "arm_l_lower",
       "parent": "arm_l_upper",
-      "x": 0.1138,
+      "x": 0.3795,
       "y": 0.666,
       "length": 0
     },
     {
       "name": "arm_r_lower",
       "parent": "arm_r_upper",
-      "x": 0.5786,
+      "x": 0.6178,
       "y": 0.666,
       "length": 0
     },
@@ -108,14 +108,14 @@
     {
       "name": "leg_l_lower",
       "parent": "leg_l_upper",
-      "x": 0.4038,
+      "x": 0.3905,
       "y": 0.8457,
       "length": 0
     },
     {
       "name": "leg_r_lower",
       "parent": "leg_r_upper",
-      "x": 0.607,
+      "x": 0.6216,
       "y": 0.8457,
       "length": 0
     }

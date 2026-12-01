@@ -41,6 +41,13 @@
 
 **作品分布**：恋与制作人 5 · 恋与深空 5 · 光与夜之恋 5 · 原神 18 · AI 拟人化 9
 
+**AI 娘授权分两种**：
+
+| 授权 | 角色 | 可商用 |
+| --- | --- | --- |
+| `LicenseRef-Yuban-Original` | Claude娘、GPT娘、Kimi娘 | ✅（依据文字设定自绘） |
+| `CC-BY-NC-SA-4.0` | DeepSeek娘、Gemini娘、GLM娘、豆包娘、千问娘、Grok娘 | ❌（以 CrossPet 立绘为参考的衍生作品） |
+
 ### 字段说明
 
 `manifest.json`
@@ -99,12 +106,14 @@
 > **收取服务器费通常被认定为商业性使用**，因此未获授权或采用 NC 协议的条目
 > 一律标记为 `commercialUse: false`，不得纳入付费集合。
 
-**当前可商用（9 条）**：九位 AI 娘。
-其形象已全部**依据公开外观设定独立重绘**，不使用、不改编任何第三方立绘，
-故可随付费服务分发。
+**当前可商用（3 条）**：Claude娘、GPT娘、Kimi娘。
+依据公开外观设定以文字描述独立绘制，不使用、不改编第三方立绘。
 
-**当前仅非商用（33 条）**：恋与制作人、恋与深空、光与夜之恋、原神中的角色。
-角色与美术著作权归原厂（叠纸 / 腾讯 / 米哈游），未获授权，付费分发风险极高。
+**当前仅非商用（39 条）**：
+- 恋与制作人 / 恋与深空 / 光与夜之恋 / 原神 等 33 位游戏角色
+  （著作权归叠纸 / 腾讯 / 米哈游，未获授权）
+- DeepSeek娘、Gemini娘、GLM娘、豆包娘、千问娘、Grok娘 6 位 AI 娘
+  （以 CrossPet 立绘为参考的衍生作品，CC BY-NC-SA 4.0 禁止商用）
 
 > 宣传时请注意：AI 娘虽为自绘，但所拟人化的产品名称与商标归各自公司所有，
 > 请勿暗示与 Anthropic、OpenAI、DeepSeek、Google、智谱、字节跳动、
@@ -147,15 +156,23 @@ python tools/rig_annotate.py assets/persona/<id>_chibi.png --out-dir assets/pers
 
 ### AI 拟人化角色
 
-`AI拟人化` 分类下的九位 AI 娘，其**外观设计参照社区公开的角色形象描述**
-（发色、瞳色、服饰、配饰、气质等客观特征），**美术由本项目独立绘制**，
-不使用、不改编 CrossPet 或其他第三方的立绘素材。
+`AI拟人化` 分类下的九位 AI 娘，按素材来源分两类：
 
-因此这九位采用自有授权（`LicenseRef-Yuban-Original`），可随付费服务分发。
+**一、自绘（可商用）**——Claude娘、GPT娘、Kimi娘
+依据公开的角色外观描述（发色、瞳色、服饰、配饰、气质等客观特征）
+以文字描述独立绘制，不使用、不改编任何第三方立绘。
+授权：`LicenseRef-Yuban-Original`。
 
-**设定参考与致谢**
+**二、CrossPet 衍生（非商用）**——DeepSeek娘、Gemini娘、GLM娘、豆包娘、千问娘、Grok娘
+以开源项目 [CrossPet](https://github.com/lokicorvus/crosspet) 的角色立绘为参考，
+经图生图改编而成，属其**衍生作品**，遵循
+**[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans)**：
 
-角色形象的最初创意来自社区对 AI 产品的拟人化二创，特此致谢：
+- **署名**：注明 CrossPet 及下列原作者
+- **非商业性使用**：不得用于商业目的（含收取服务器费）
+- **相同方式共享**：衍生作品须以 CC BY-NC-SA 4.0 发布
+
+**形象创意来源**
 
 | 角色 | 形象创意来源 |
 | --- | --- |
@@ -168,9 +185,6 @@ python tools/rig_annotate.py assets/persona/<id>_chibi.png --out-dir assets/pers
 | Grok娘 | 哥特小恶魔女王：B 站 ZipZipPipe |
 | Gemini娘 | 社区流行的 Gemini 娘设定（猫耳、异色瞳、四芒星发饰） |
 | Claude娘 | 社区流行的 Claude 娘设定（铜橙长发、橙花发饰、书） |
-
-另可参考开源项目 [CrossPet](https://github.com/lokicorvus/crosspet)
-（其立绘为 CC BY-NC-SA 4.0，本项目未使用其素材）。
 
 「Claude」「GPT」「ChatGPT」「DeepSeek」「Gemini」「GLM」「Qwen」「千问」
 「Grok」「xAI」「Kimi」「月之暗面」「豆包」「字节跳动」是各自公司的商标。
