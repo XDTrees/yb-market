@@ -218,41 +218,46 @@ def estimate(im: Image.Image):
         pts[name] = (cx_body, y)
 
     # 手臂：在肩/肘/腕高度找左右两段（3 段说明四肢分离）
-    for key, vr in (("shoulder", v["shoulder_l"]),
-                    ("arm_upper", v["arm_l_upper"]),
-                    ("arm_lower", v["arm_l_lower"])):
+    # 命名遵循 CHIBI-SPEC 4.0：arm_l_upper / arm_r_upper（左右在前，段位在后）
+    for side_l, side_r, vr in (
+        ("shoulder_l", "shoulder_r", v["shoulder_l"]),
+        ("arm_l_upper", "arm_r_upper", v["arm_l_upper"]),
+        ("arm_l_lower", "arm_r_lower", v["arm_l_lower"]),
+    ):
         y = int(y0 + bh * vr)
         y = max(0, min(h - 1, y))
         segs = segments_at(mask, w, h, y, x0, x1)
         segs = [s for s in segs if s[1] >= bw * 0.04]
         if len(segs) >= 3:
-            pts[f"{key}_l"] = (segs[0][0], y)
-            pts[f"{key}_r"] = (segs[-1][0], y)
+            pts[side_l] = (segs[0][0], y)
+            pts[side_r] = (segs[-1][0], y)
         elif len(segs) == 2:
-            pts[f"{key}_l"] = (segs[0][0], y)
-            pts[f"{key}_r"] = (segs[-1][0], y)
+            pts[side_l] = (segs[0][0], y)
+            pts[side_r] = (segs[-1][0], y)
         else:
-            # 手臂与躯干粘连（袍子/袖子遮住）→ 按体宽比例估算左右位置，
-            # 供人工在 Spine 里微调
-            span = {"shoulder": 0.34, "arm_upper": 0.30, "arm_lower": 0.26}[key]
+            # 手臂与躯干粘连（袍子/袖子遮住）→ 按体宽比例估算左右位置
+            span = {"shoulder_l": 0.34, "arm_l_upper": 0.30,
+                    "arm_l_lower": 0.26}[side_l]
             half = bw * span / 2
-            pts[f"{key}_l"] = (cx_body - half, y)
-            pts[f"{key}_r"] = (cx_body + half, y)
+            pts[side_l] = (cx_body - half, y)
+            pts[side_r] = (cx_body + half, y)
 
     # 腿：在髋/膝高度找两段
-    for key, vr in (("leg_upper", v["leg_l_upper"]),
-                    ("leg_lower", v["leg_l_lower"])):
+    for side_l, side_r, vr in (
+        ("leg_l_upper", "leg_r_upper", v["leg_l_upper"]),
+        ("leg_l_lower", "leg_r_lower", v["leg_l_lower"]),
+    ):
         y = int(y0 + bh * vr)
         y = max(0, min(h - 1, y))
         segs = segments_at(mask, w, h, y, x0, x1)
         segs = [s for s in segs if s[1] >= bw * 0.05]
         if len(segs) >= 2:
-            pts[f"{key}_l"] = (segs[0][0], y)
-            pts[f"{key}_r"] = (segs[-1][0], y)
+            pts[side_l] = (segs[0][0], y)
+            pts[side_r] = (segs[-1][0], y)
         else:
             half = bw * 0.11
-            pts[f"{key}_l"] = (cx_body - half, y)
-            pts[f"{key}_r"] = (cx_body + half, y)
+            pts[side_l] = (cx_body - half, y)
+            pts[side_r] = (cx_body + half, y)
 
     out = {}
     for name, (px_, py_) in pts.items():

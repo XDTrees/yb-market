@@ -5,7 +5,7 @@
     "h": 512
   },
   "coordinateSystem": "normalized-0-1, origin top-left",
-  "boneCount": 24,
+  "boneCount": 16,
   "bones": [
     {
       "name": "root",
@@ -66,111 +66,55 @@
     {
       "name": "arm_l_upper",
       "parent": "shoulder_l",
-      "x": 0.4983,
+      "x": 0.3637,
       "y": 0.5293,
       "length": 0
     },
     {
       "name": "arm_r_upper",
       "parent": "shoulder_r",
-      "x": 0.4983,
+      "x": 0.6329,
       "y": 0.5293,
       "length": 0
     },
     {
       "name": "arm_l_lower",
       "parent": "arm_l_upper",
-      "x": 0.4983,
+      "x": 0.1871,
       "y": 0.6211,
       "length": 0
     },
     {
       "name": "arm_r_lower",
       "parent": "arm_r_upper",
-      "x": 0.4983,
+      "x": 0.5364,
       "y": 0.6211,
       "length": 0
     },
     {
       "name": "leg_l_upper",
       "parent": "hip",
-      "x": 0.4983,
+      "x": 0.1308,
       "y": 0.666,
       "length": 0
     },
     {
       "name": "leg_r_upper",
       "parent": "hip",
-      "x": 0.4983,
+      "x": 0.8411,
       "y": 0.666,
       "length": 0
     },
     {
       "name": "leg_l_lower",
       "parent": "leg_l_upper",
-      "x": 0.4983,
+      "x": 0.3444,
       "y": 0.8242,
       "length": 0
     },
     {
       "name": "leg_r_lower",
       "parent": "leg_r_upper",
-      "x": 0.4983,
-      "y": 0.8242,
-      "length": 0
-    },
-    {
-      "name": "arm_upper_l",
-      "parent": null,
-      "x": 0.3637,
-      "y": 0.5293,
-      "length": 0
-    },
-    {
-      "name": "arm_upper_r",
-      "parent": null,
-      "x": 0.6329,
-      "y": 0.5293,
-      "length": 0
-    },
-    {
-      "name": "arm_lower_l",
-      "parent": null,
-      "x": 0.1871,
-      "y": 0.6211,
-      "length": 0
-    },
-    {
-      "name": "arm_lower_r",
-      "parent": null,
-      "x": 0.5364,
-      "y": 0.6211,
-      "length": 0
-    },
-    {
-      "name": "leg_upper_l",
-      "parent": null,
-      "x": 0.1308,
-      "y": 0.666,
-      "length": 0
-    },
-    {
-      "name": "leg_upper_r",
-      "parent": null,
-      "x": 0.8411,
-      "y": 0.666,
-      "length": 0
-    },
-    {
-      "name": "leg_lower_l",
-      "parent": null,
-      "x": 0.3444,
-      "y": 0.8242,
-      "length": 0
-    },
-    {
-      "name": "leg_lower_r",
-      "parent": null,
       "x": 0.5828,
       "y": 0.8242,
       "length": 0
