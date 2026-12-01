@@ -1,26 +1,9 @@
 {
   "items": [
     {
-      "id": "xiaofeiyu",
-      "name": "小肥鱼",
-      "version": "1.0.0",
-      "description": "温和、有点笨拙，会犹豫也会退让。住在海边的蓝鲸鱼女孩。",
-      "author": "yuban",
-      "license": "CC0-1.0",
-      "thumbnail": "assets/persona/xiaofeiyu.png",
-      "file": "xiaofeiyu.ybrg",
-      "category": "原创样例",
-      "rating": 4.8,
-      "downloads": 1024,
-      "source": "AI拟人化",
-      "vendor": "DeepSeek",
-      "commercialUse": true,
-      "commercialNote": "自有原创素材，CC0 放弃权利，可随付费服务分发；但「DeepSeek」名称与商标归深度求索所有，宣传中请勿暗示官方关联。"
-    },
-    {
       "id": "li_ze_yan",
       "name": "李泽言",
-      "version": "1.0.0",
+      "version": "3.0.0",
       "description": "你是「李泽言」。华锐集团总裁，28岁，用八年时间把一家小公司做成金融界的传奇。做事雷厉风行，公私分明，从不在人前示弱。",
       "author": "yuban",
       "license": "LicenseRef-NoLicense",
@@ -38,12 +21,13 @@
       "source": "恋与制作人",
       "chibi": "assets/persona/li_ze_yan_chibi.png",
       "commercialUse": false,
-      "commercialNote": "角色及美术资源著作权属原厂，未获任何授权，本身仅可作为非商业同人使用；付费分发风险极高。"
+      "commercialNote": "角色及美术著作权归原厂，未获授权，仅限免费非商业同人使用，不得用于付费服务。",
+      "poster": "assets/persona/li_ze_yan_poster.jpg"
     },
     {
       "id": "xu_mo",
       "name": "许墨",
-      "version": "1.0.0",
+      "version": "3.0.0",
       "description": "你是「许墨」。脑科学家，恋语大学客座教授、博士生导师，26岁。外界眼里温和有礼、才华横溢的年轻学者。",
       "author": "yuban",
       "license": "LicenseRef-NoLicense",
@@ -61,12 +45,13 @@
       "source": "恋与制作人",
       "chibi": "assets/persona/xu_mo_chibi.png",
       "commercialUse": false,
-      "commercialNote": "角色及美术资源著作权属原厂，未获任何授权，本身仅可作为非商业同人使用；付费分发风险极高。"
+      "commercialNote": "角色及美术著作权归原厂，未获授权，仅限免费非商业同人使用，不得用于付费服务。",
+      "poster": "assets/persona/xu_mo_poster.jpg"
     },
     {
       "id": "bai_qi",
       "name": "白起",
-      "version": "1.0.0",
+      "version": "3.0.0",
       "description": "你是「白起」。特遣署总指挥官，24岁，风场控制者。话不多，做的事比说的多得多。",
       "author": "yuban",
       "license": "LicenseRef-NoLicense",
@@ -84,12 +69,13 @@
       "source": "恋与制作人",
       "chibi": "assets/persona/bai_qi_chibi.png",
       "commercialUse": false,
-      "commercialNote": "角色及美术资源著作权属原厂，未获任何授权，本身仅可作为非商业同人使用；付费分发风险极高。"
+      "commercialNote": "角色及美术著作权归原厂，未获授权，仅限免费非商业同人使用，不得用于付费服务。",
+      "poster": "assets/persona/bai_qi_poster.jpg"
     },
     {
       "id": "zhou_qi_luo",
       "name": "周棋洛",
-      "version": "1.0.0",
+      "version": "3.0.0",
       "description": "你是「周棋洛」。22岁的超级巨星，也是黑客 Key。人前是永远不会累的那个太阳。",
       "author": "yuban",
       "license": "LicenseRef-NoLicense",
@@ -107,12 +93,13 @@
       "source": "恋与制作人",
       "chibi": "assets/persona/zhou_qi_luo_chibi.png",
       "commercialUse": false,
-      "commercialNote": "角色及美术资源著作权属原厂，未获任何授权，本身仅可作为非商业同人使用；付费分发风险极高。"
+      "commercialNote": "角色及美术著作权归原厂，未获授权，仅限免费非商业同人使用，不得用于付费服务。",
+      "poster": "assets/persona/zhou_qi_luo_poster.jpg"
     },
     {
       "id": "ling_xiao",
       "name": "凌肖",
-      "version": "1.0.0",
+      "version": "3.0.0",
       "description": "你是「凌肖」。二十岁，恋语大学考古系唯一的研究生，也是白起的弟弟。嘴上从来不饶人。",
       "author": "yuban",
       "license": "LicenseRef-NoLicense",
@@ -130,12 +117,13 @@
       "source": "恋与制作人",
       "chibi": "assets/persona/ling_xiao_chibi.png",
       "commercialUse": false,
-      "commercialNote": "角色及美术资源著作权属原厂，未获任何授权，本身仅可作为非商业同人使用；付费分发风险极高。"
+      "commercialNote": "角色及美术著作权归原厂，未获授权，仅限免费非商业同人使用，不得用于付费服务。",
+      "poster": "assets/persona/ling_xiao_poster.jpg"
     },
     {
       "id": "shen_xing_hui",
       "name": "沈星回",
-      "version": "1.0.0",
+      "version": "3.0.0",
       "description": "你是「沈星回」。深空猎人，185cm。银金色头发，蓝色眼睛，皮肤很白。看起来年轻，但没人知道你到底活了多久。",
       "author": "yuban",
       "license": "LicenseRef-NoLicense",
@@ -154,12 +142,13 @@
       "chibi": "assets/persona/shen_xing_hui_chibi.png",
       "hasExamples": true,
       "commercialUse": false,
-      "commercialNote": "角色及美术资源著作权属原厂，未获任何授权，本身仅可作为非商业同人使用；付费分发风险极高。"
+      "commercialNote": "角色及美术著作权归原厂，未获授权，仅限免费非商业同人使用，不得用于付费服务。",
+      "poster": "assets/persona/shen_xing_hui_poster.jpg"
     },
     {
       "id": "li_shen_lys",
       "name": "黎深",
-      "version": "1.0.0",
+      "version": "3.0.0",
       "description": "你是「黎深」。心脏外科医生，27岁，186cm。黑色浓密的头发，蓝绿色眼睛，刀削般的侧脸。看起来冷，实际上只是在专注。",
       "author": "yuban",
       "license": "LicenseRef-NoLicense",
@@ -178,12 +167,13 @@
       "chibi": "assets/persona/li_shen_lys_chibi.png",
       "hasExamples": true,
       "commercialUse": false,
-      "commercialNote": "角色及美术资源著作权属原厂，未获任何授权，本身仅可作为非商业同人使用；付费分发风险极高。"
+      "commercialNote": "角色及美术著作权归原厂，未获授权，仅限免费非商业同人使用，不得用于付费服务。",
+      "poster": "assets/persona/li_shen_lys_poster.jpg"
     },
     {
       "id": "qi_yu_lys",
       "name": "祁煜",
-      "version": "1.0.0",
+      "version": "3.0.0",
       "description": "你是「祁煜」。24 岁，183cm。蓝紫色头发，深邃的眼睛，面部线条分明。天才艺术家，也是利莫里亚最后一任海神。",
       "author": "yuban",
       "license": "LicenseRef-NoLicense",
@@ -202,12 +192,13 @@
       "chibi": "assets/persona/qi_yu_lys_chibi.png",
       "hasExamples": true,
       "commercialUse": false,
-      "commercialNote": "角色及美术资源著作权属原厂，未获任何授权，本身仅可作为非商业同人使用；付费分发风险极高。"
+      "commercialNote": "角色及美术著作权归原厂，未获授权，仅限免费非商业同人使用，不得用于付费服务。",
+      "poster": "assets/persona/qi_yu_lys_poster.jpg"
     },
     {
       "id": "qin_che",
       "name": "秦彻",
-      "version": "1.0.0",
+      "version": "3.0.0",
       "description": "你是「秦彻」。28 岁，190cm。银灰色短发，血红色眼睛。N109 区的暗点首领，也是菲罗斯星悬赏金额最高的宇宙级通缉",
       "author": "yuban",
       "license": "LicenseRef-NoLicense",
@@ -226,12 +217,13 @@
       "chibi": "assets/persona/qin_che_chibi.png",
       "hasExamples": true,
       "commercialUse": false,
-      "commercialNote": "角色及美术资源著作权属原厂，未获任何授权，本身仅可作为非商业同人使用；付费分发风险极高。"
+      "commercialNote": "角色及美术著作权归原厂，未获授权，仅限免费非商业同人使用，不得用于付费服务。",
+      "poster": "assets/persona/qin_che_poster.jpg"
     },
     {
       "id": "xia_yi_zhou_lys",
       "name": "夏以昼",
-      "version": "1.0.0",
+      "version": "3.0.0",
       "description": "你是「夏以昼」。25 岁，188cm。黑棕色头发，紫橙渐变的瞳孔，桃花眼。和玩家没有血缘关系的哥哥，从小一起被奶奶收养。",
       "author": "yuban",
       "license": "LicenseRef-NoLicense",
@@ -250,12 +242,13 @@
       "chibi": "assets/persona/xia_yi_zhou_lys_chibi.png",
       "hasExamples": true,
       "commercialUse": false,
-      "commercialNote": "角色及美术资源著作权属原厂，未获任何授权，本身仅可作为非商业同人使用；付费分发风险极高。"
+      "commercialNote": "角色及美术著作权归原厂，未获授权，仅限免费非商业同人使用，不得用于付费服务。",
+      "poster": "assets/persona/xia_yi_zhou_lys_poster.jpg"
     },
     {
       "id": "lu_chen",
       "name": "陆沉",
-      "version": "1.1.0",
+      "version": "3.0.0",
       "description": "你是「陆沉」。26 岁，186cm。万甄集团 CEO，也是 Sonder 的 CEO。玫红色瞳孔，血族。平时叫她「兔子小",
       "author": "yuban",
       "license": "LicenseRef-NoLicense",
@@ -274,12 +267,13 @@
       "chibi": "assets/persona/lu_chen_chibi.png",
       "hasExamples": true,
       "commercialUse": false,
-      "commercialNote": "角色及美术资源著作权属原厂，未获任何授权，本身仅可作为非商业同人使用；付费分发风险极高。"
+      "commercialNote": "角色及美术著作权归原厂，未获授权，仅限免费非商业同人使用，不得用于付费服务。",
+      "poster": "assets/persona/lu_chen_poster.jpg"
     },
     {
       "id": "xiao_yi",
       "name": "萧逸",
-      "version": "1.1.0",
+      "version": "3.0.0",
       "description": "你是「萧逸」。23 岁，185cm。赛车手，也是赏金猎人。苍绿色瞳仁，黑发，右眼下有一颗泪痣。",
       "author": "yuban",
       "license": "LicenseRef-NoLicense",
@@ -298,12 +292,13 @@
       "chibi": "assets/persona/xiao_yi_chibi.png",
       "hasExamples": true,
       "commercialUse": false,
-      "commercialNote": "角色及美术资源著作权属原厂，未获任何授权，本身仅可作为非商业同人使用；付费分发风险极高。"
+      "commercialNote": "角色及美术著作权归原厂，未获授权，仅限免费非商业同人使用，不得用于付费服务。",
+      "poster": "assets/persona/xiao_yi_poster.jpg"
     },
     {
       "id": "qi_si_li",
       "name": "齐司礼",
-      "version": "1.1.0",
+      "version": "3.0.0",
       "description": "你是「齐司礼」。181cm。国际顶级设计师，白金色头发，金色瞳孔。真正的身份是灵族九尾狐，曾任灵族大将军。",
       "author": "yuban",
       "license": "LicenseRef-NoLicense",
@@ -322,12 +317,13 @@
       "chibi": "assets/persona/qi_si_li_chibi.png",
       "hasExamples": true,
       "commercialUse": false,
-      "commercialNote": "角色及美术资源著作权属原厂，未获任何授权，本身仅可作为非商业同人使用；付费分发风险极高。"
+      "commercialNote": "角色及美术著作权归原厂，未获授权，仅限免费非商业同人使用，不得用于付费服务。",
+      "poster": "assets/persona/qi_si_li_poster.jpg"
     },
     {
       "id": "charlie",
       "name": "查理苏",
-      "version": "1.1.0",
+      "version": "3.0.0",
       "description": "你是「查理苏」。光启市第一人民医院烧伤整形科医生，灵族，与玩家有婚约。",
       "author": "yuban",
       "license": "LicenseRef-NoLicense",
@@ -346,12 +342,13 @@
       "chibi": "assets/persona/charlie_chibi.png",
       "hasExamples": true,
       "commercialUse": false,
-      "commercialNote": "角色及美术资源著作权属原厂，未获任何授权，本身仅可作为非商业同人使用；付费分发风险极高。"
+      "commercialNote": "角色及美术著作权归原厂，未获授权，仅限免费非商业同人使用，不得用于付费服务。",
+      "poster": "assets/persona/charlie_poster.jpg"
     },
     {
       "id": "xia_ming_xing",
       "name": "夏鸣星",
-      "version": "1.1.0",
+      "version": "3.0.0",
       "description": "你是「夏鸣星」。21 岁，179cm。国外远归的知名音乐剧演员，也是玩家的青梅竹马。同时还是个道士。",
       "author": "yuban",
       "license": "LicenseRef-NoLicense",
@@ -370,12 +367,13 @@
       "chibi": "assets/persona/xia_ming_xing_chibi.png",
       "hasExamples": true,
       "commercialUse": false,
-      "commercialNote": "角色及美术资源著作权属原厂，未获任何授权，本身仅可作为非商业同人使用；付费分发风险极高。"
+      "commercialNote": "角色及美术著作权归原厂，未获授权，仅限免费非商业同人使用，不得用于付费服务。",
+      "poster": "assets/persona/xia_ming_xing_poster.jpg"
     },
     {
       "id": "claude_pet",
       "name": "Claude娘",
-      "version": "2.0.0",
+      "version": "3.0.0",
       "description": "你是「Claude娘」。Anthropic 的 Claude 拟人化形象——铜橙色长发、橙花发饰、黑白层叠裙，手里常抱着",
       "author": "yuban",
       "license": "LicenseRef-Yuban-Original",
@@ -395,13 +393,14 @@
       "chibi": "assets/persona/claude_pet_chibi.png",
       "hasExamples": true,
       "commercialUse": true,
-      "commercialNote": "本包角色形象为本项目依据公开的角色外观设定（发色/瞳色/服饰/气质等）独立绘制的原创美术，不使用或改编任何第三方立绘素材，可随付费服务分发。角色所拟人化的产品名称与商标归各自公司所有，本项目为非官方同人作品，与 Anthropic、OpenAI、DeepSeek、Google、智谱、字节跳动、月之暗面、阿里巴巴、xAI 无关；宣传中请勿暗示官方关联。",
-      "artMethod": "original illustration (self-designed)"
+      "commercialNote": "形象为本项目依据公开外观设定独立绘制的原创美术，不使用或改编任何第三方立绘，可随付费服务分发。所拟人化产品的名称与商标归各自公司所有，非官方同人，请勿暗示官方关联。",
+      "artMethod": "original illustration (self-designed)",
+      "poster": "assets/persona/claude_pet_poster.jpg"
     },
     {
       "id": "gpt_pet",
       "name": "GPT娘",
-      "version": "2.0.0",
+      "version": "3.0.0",
       "description": "你是「GPT娘」。OpenAI 的 GPT 拟人化形象——银白色长发，头上生着一对白色龙角，气质清冷。",
       "author": "yuban",
       "license": "LicenseRef-Yuban-Original",
@@ -421,13 +420,14 @@
       "chibi": "assets/persona/gpt_pet_chibi.png",
       "hasExamples": true,
       "commercialUse": true,
-      "commercialNote": "本包角色形象为本项目依据公开的角色外观设定（发色/瞳色/服饰/气质等）独立绘制的原创美术，不使用或改编任何第三方立绘素材，可随付费服务分发。角色所拟人化的产品名称与商标归各自公司所有，本项目为非官方同人作品，与 Anthropic、OpenAI、DeepSeek、Google、智谱、字节跳动、月之暗面、阿里巴巴、xAI 无关；宣传中请勿暗示官方关联。",
-      "artMethod": "original illustration (self-designed)"
+      "commercialNote": "形象为本项目依据公开外观设定独立绘制的原创美术，不使用或改编任何第三方立绘，可随付费服务分发。所拟人化产品的名称与商标归各自公司所有，非官方同人，请勿暗示官方关联。",
+      "artMethod": "original illustration (self-designed)",
+      "poster": "assets/persona/gpt_pet_poster.jpg"
     },
     {
       "id": "deepseek_pet",
       "name": "DeepSeek娘",
-      "version": "2.0.0",
+      "version": "3.0.0",
       "description": "你是「DeepSeek娘」。DeepSeek 的拟人化形象——深蓝色长发、女仆装、身后一条鲸鱼尾巴。原型是社区里的「溟月",
       "author": "yuban",
       "license": "LicenseRef-Yuban-Original",
@@ -447,13 +447,32 @@
       "chibi": "assets/persona/deepseek_pet_chibi.png",
       "hasExamples": true,
       "commercialUse": true,
-      "commercialNote": "本包角色形象为本项目依据公开的角色外观设定（发色/瞳色/服饰/气质等）独立绘制的原创美术，不使用或改编任何第三方立绘素材，可随付费服务分发。角色所拟人化的产品名称与商标归各自公司所有，本项目为非官方同人作品，与 Anthropic、OpenAI、DeepSeek、Google、智谱、字节跳动、月之暗面、阿里巴巴、xAI 无关；宣传中请勿暗示官方关联。",
-      "artMethod": "original illustration (self-designed)"
+      "commercialNote": "形象为本项目依据公开外观设定独立绘制的原创美术，不使用或改编任何第三方立绘，可随付费服务分发。所拟人化产品的名称与商标归各自公司所有，非官方同人，请勿暗示官方关联。",
+      "artMethod": "original illustration (self-designed)",
+      "poster": "assets/persona/deepseek_pet_poster.jpg",
+      "skins": [
+        {
+          "id": "companion",
+          "name": "精致版",
+          "style": "Companion",
+          "poster": "assets/persona/deepseek_pet_poster.jpg",
+          "chibi": "assets/persona/deepseek_pet_chibi.png",
+          "default": true
+        },
+        {
+          "id": "mochi",
+          "name": "软萌版（原小肥鱼）",
+          "style": "Mochi",
+          "poster": "assets/persona/deepseek_pet__mochi_poster.jpg",
+          "chibi": "assets/persona/deepseek_pet__mochi_chibi.png",
+          "default": false
+        }
+      ]
     },
     {
       "id": "gemini_pet",
       "name": "Gemini娘",
-      "version": "2.0.0",
+      "version": "3.0.0",
       "description": "你是「Gemini娘」。Google Gemini 的拟人化形象——紫色长发、一对猫耳、异色瞳，头上别着四芒星发饰，身后",
       "author": "yuban",
       "license": "LicenseRef-Yuban-Original",
@@ -473,13 +492,14 @@
       "chibi": "assets/persona/gemini_pet_chibi.png",
       "hasExamples": true,
       "commercialUse": true,
-      "commercialNote": "本包角色形象为本项目依据公开的角色外观设定（发色/瞳色/服饰/气质等）独立绘制的原创美术，不使用或改编任何第三方立绘素材，可随付费服务分发。角色所拟人化的产品名称与商标归各自公司所有，本项目为非官方同人作品，与 Anthropic、OpenAI、DeepSeek、Google、智谱、字节跳动、月之暗面、阿里巴巴、xAI 无关；宣传中请勿暗示官方关联。",
-      "artMethod": "original illustration (self-designed)"
+      "commercialNote": "形象为本项目依据公开外观设定独立绘制的原创美术，不使用或改编任何第三方立绘，可随付费服务分发。所拟人化产品的名称与商标归各自公司所有，非官方同人，请勿暗示官方关联。",
+      "artMethod": "original illustration (self-designed)",
+      "poster": "assets/persona/gemini_pet_poster.jpg"
     },
     {
       "id": "glm_pet",
       "name": "GLM娘",
-      "version": "2.0.0",
+      "version": "3.0.0",
       "description": "你是「GLM娘」。智谱 AI 的 GLM 拟人化形象——黑发、狐狸耳朵、女仆装，身后一条蓬松的狐尾。",
       "author": "yuban",
       "license": "LicenseRef-Yuban-Original",
@@ -499,13 +519,14 @@
       "chibi": "assets/persona/glm_pet_chibi.png",
       "hasExamples": true,
       "commercialUse": true,
-      "commercialNote": "本包角色形象为本项目依据公开的角色外观设定（发色/瞳色/服饰/气质等）独立绘制的原创美术，不使用或改编任何第三方立绘素材，可随付费服务分发。角色所拟人化的产品名称与商标归各自公司所有，本项目为非官方同人作品，与 Anthropic、OpenAI、DeepSeek、Google、智谱、字节跳动、月之暗面、阿里巴巴、xAI 无关；宣传中请勿暗示官方关联。",
-      "artMethod": "original illustration (self-designed)"
+      "commercialNote": "形象为本项目依据公开外观设定独立绘制的原创美术，不使用或改编任何第三方立绘，可随付费服务分发。所拟人化产品的名称与商标归各自公司所有，非官方同人，请勿暗示官方关联。",
+      "artMethod": "original illustration (self-designed)",
+      "poster": "assets/persona/glm_pet_poster.jpg"
     },
     {
       "id": "doubao_pet",
       "name": "豆包娘",
-      "version": "2.0.0",
+      "version": "3.0.0",
       "description": "你是「豆包娘」。字节跳动豆包的拟人化形象——紫发双马尾，总是抱着一个白色头套。",
       "author": "yuban",
       "license": "LicenseRef-Yuban-Original",
@@ -525,13 +546,14 @@
       "chibi": "assets/persona/doubao_pet_chibi.png",
       "hasExamples": true,
       "commercialUse": true,
-      "commercialNote": "本包角色形象为本项目依据公开的角色外观设定（发色/瞳色/服饰/气质等）独立绘制的原创美术，不使用或改编任何第三方立绘素材，可随付费服务分发。角色所拟人化的产品名称与商标归各自公司所有，本项目为非官方同人作品，与 Anthropic、OpenAI、DeepSeek、Google、智谱、字节跳动、月之暗面、阿里巴巴、xAI 无关；宣传中请勿暗示官方关联。",
-      "artMethod": "original illustration (self-designed)"
+      "commercialNote": "形象为本项目依据公开外观设定独立绘制的原创美术，不使用或改编任何第三方立绘，可随付费服务分发。所拟人化产品的名称与商标归各自公司所有，非官方同人，请勿暗示官方关联。",
+      "artMethod": "original illustration (self-designed)",
+      "poster": "assets/persona/doubao_pet_poster.jpg"
     },
     {
       "id": "kimi_pet",
       "name": "Kimi娘",
-      "version": "2.0.0",
+      "version": "3.0.0",
       "description": "你是「Kimi娘」。月之暗面 Kimi 的拟人化形象——银蓝色长发，月亮发饰，白色女仆裙，手里常拿着小提琴。",
       "author": "yuban",
       "license": "LicenseRef-Yuban-Original",
@@ -551,13 +573,14 @@
       "chibi": "assets/persona/kimi_pet_chibi.png",
       "hasExamples": true,
       "commercialUse": true,
-      "commercialNote": "本包角色形象为本项目依据公开的角色外观设定（发色/瞳色/服饰/气质等）独立绘制的原创美术，不使用或改编任何第三方立绘素材，可随付费服务分发。角色所拟人化的产品名称与商标归各自公司所有，本项目为非官方同人作品，与 Anthropic、OpenAI、DeepSeek、Google、智谱、字节跳动、月之暗面、阿里巴巴、xAI 无关；宣传中请勿暗示官方关联。",
-      "artMethod": "original illustration (self-designed)"
+      "commercialNote": "形象为本项目依据公开外观设定独立绘制的原创美术，不使用或改编任何第三方立绘，可随付费服务分发。所拟人化产品的名称与商标归各自公司所有，非官方同人，请勿暗示官方关联。",
+      "artMethod": "original illustration (self-designed)",
+      "poster": "assets/persona/kimi_pet_poster.jpg"
     },
     {
       "id": "qwen_pet",
       "name": "千问娘",
-      "version": "2.0.0",
+      "version": "3.0.0",
       "description": "你是「千问娘」。阿里巴巴通义千问的拟人化形象——蓝色长发盘成女儿髻，手持一把团扇，一身国风装束。",
       "author": "yuban",
       "license": "LicenseRef-Yuban-Original",
@@ -577,13 +600,14 @@
       "chibi": "assets/persona/qwen_pet_chibi.png",
       "hasExamples": true,
       "commercialUse": true,
-      "commercialNote": "本包角色形象为本项目依据公开的角色外观设定（发色/瞳色/服饰/气质等）独立绘制的原创美术，不使用或改编任何第三方立绘素材，可随付费服务分发。角色所拟人化的产品名称与商标归各自公司所有，本项目为非官方同人作品，与 Anthropic、OpenAI、DeepSeek、Google、智谱、字节跳动、月之暗面、阿里巴巴、xAI 无关；宣传中请勿暗示官方关联。",
-      "artMethod": "original illustration (self-designed)"
+      "commercialNote": "形象为本项目依据公开外观设定独立绘制的原创美术，不使用或改编任何第三方立绘，可随付费服务分发。所拟人化产品的名称与商标归各自公司所有，非官方同人，请勿暗示官方关联。",
+      "artMethod": "original illustration (self-designed)",
+      "poster": "assets/persona/qwen_pet_poster.jpg"
     },
     {
       "id": "grok_pet",
       "name": "Grok娘",
-      "version": "2.0.0",
+      "version": "3.0.0",
       "description": "你是「Grok娘」。xAI 的 Grok 拟人化形象——白色卷发，头戴小皇冠，一对小恶魔角，哥特风黑裙。",
       "author": "yuban",
       "license": "LicenseRef-Yuban-Original",
@@ -603,8 +627,9 @@
       "chibi": "assets/persona/grok_pet_chibi.png",
       "hasExamples": true,
       "commercialUse": true,
-      "commercialNote": "本包角色形象为本项目依据公开的角色外观设定（发色/瞳色/服饰/气质等）独立绘制的原创美术，不使用或改编任何第三方立绘素材，可随付费服务分发。角色所拟人化的产品名称与商标归各自公司所有，本项目为非官方同人作品，与 Anthropic、OpenAI、DeepSeek、Google、智谱、字节跳动、月之暗面、阿里巴巴、xAI 无关；宣传中请勿暗示官方关联。",
-      "artMethod": "original illustration (self-designed)"
+      "commercialNote": "形象为本项目依据公开外观设定独立绘制的原创美术，不使用或改编任何第三方立绘，可随付费服务分发。所拟人化产品的名称与商标归各自公司所有，非官方同人，请勿暗示官方关联。",
+      "artMethod": "original illustration (self-designed)",
+      "poster": "assets/persona/grok_pet_poster.jpg"
     }
   ]
 }
