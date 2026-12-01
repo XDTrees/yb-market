@@ -9,7 +9,7 @@
   "items": [
     {
       "id": "claude_pet",
-      "name": "Claude娘",
+      "name": "Claude",
       "version": "3.1.0",
       "description": "教养极好、举止矜持的深闺大小姐。嘴上总说本不该做，手却已经动了。",
       "author": "yuban",
@@ -35,11 +35,12 @@
       "artMethod": "original illustration (self-designed)",
       "poster": "assets/persona/claude_pet_poster.jpg",
       "skeleton": "assets/persona/rig/claude_pet__skeleton.json",
-      "rigPreview": "assets/persona/rig/claude_pet__rig.png"
+      "rigPreview": "assets/persona/rig/claude_pet__rig.png",
+      "chibiForm": "humanized"
     },
     {
       "id": "gpt_pet",
-      "name": "GPT娘",
+      "name": "GPT",
       "version": "4.1.0",
       "description": "白色龙娘，众 AI 姬中最年长的一位。话极少，每句都算数。",
       "author": "yuban",
@@ -69,9 +70,9 @@
     },
     {
       "id": "kimi_pet",
-      "name": "Kimi娘",
+      "name": "Kimi",
       "version": "3.0.0",
-      "description": "你是「Kimi娘」。月之暗面 Kimi 的拟人化形象——银蓝色长发，月亮发饰，白色女仆裙，手里常拿着小提琴。",
+      "description": "月之暗面的音乐少女，安静得像一段旋律。不常说想你，但会拉一首曲子给你听。",
       "author": "yuban",
       "license": "LicenseRef-Yuban-Original",
       "thumbnail": "assets/persona/kimi_pet.png",
@@ -94,7 +95,8 @@
       "artMethod": "original illustration (self-designed)",
       "poster": "assets/persona/kimi_pet_poster.jpg",
       "skeleton": "assets/persona/rig/kimi_pet__skeleton.json",
-      "rigPreview": "assets/persona/rig/kimi_pet__rig.png"
+      "rigPreview": "assets/persona/rig/kimi_pet__rig.png",
+      "chibiForm": "humanized"
     }
   ]
 }

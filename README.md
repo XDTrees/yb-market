@@ -27,7 +27,7 @@
 
 | 分类 | 角色 | 说明 |
 | --- | --- | --- |
-| **AI拟人化**（9） | Claude娘、GPT娘、DeepSeek娘、Gemini娘、GLM娘、豆包娘、Kimi娘、千问娘、Grok娘 | 专题分类 |
+| **AI拟人化**（9） | Claude、GPT、DeepSeek、Gemini、GLM、豆包、Kimi、千问、Grok | 专题分类（按作品来源，不按性格） |
 | 狡黠张扬（6） | 萧逸、查理苏、温迪、芙宁娜、达达利亚、八重神子 | 爱玩爱撩，锋芒外露 |
 | 活泼热烈（5） | 周棋洛、胡桃、宵宫、可莉、妮露 | 情绪外放，能量强 |
 | 冷峻寡言（4） | 白起、黎深、迪卢克、优菈 | 情绪深藏，行动多于言语 |
@@ -41,20 +41,20 @@
 
 **作品分布**：恋与制作人 5 · 恋与深空 5 · 光与夜之恋 5 · 原神 18 · AI 拟人化 9
 
-**AI 娘授权分三种**：
+**AI 拟人角色授权分三种**：
 
 | 授权 | 角色 | 可商用 |
 | --- | --- | --- |
-| `LicenseRef-Yuban-Original`（按文字设定自绘） | Claude娘、GPT娘、Kimi娘 | ✅ |
-| `LicenseRef-Yuban-Original`（按官方图标自绘） | 豆包娘 | ❌（豆包图标为字节跳动品牌资产） |
-| `CC-BY-NC-SA-4.0`（CrossPet 立绘衍生） | DeepSeek娘、Gemini娘、GLM娘、千问娘、Grok娘 | ❌ |
+| `LicenseRef-Yuban-Original`（按文字设定自绘） | Claude、GPT、Kimi | ✅ |
+| `LicenseRef-Yuban-Original`（按官方图标自绘） | 豆包 | ❌（豆包图标为字节跳动品牌资产） |
+| `CC-BY-NC-SA-4.0`（CrossPet 立绘衍生） | DeepSeek、Gemini、GLM、千问、Grok | ❌ |
 
 > **海报与小人形态不同**：海报（`_poster.jpg`）保留角色的元素特征
 > ——鲸鱼鳍耳、猫耳、狐尾、龙角等；小人（`_chibi.png`）全部**化形为人形**，
 > 不含任何兽耳、尾巴、角、眼罩，便于家园系统与桌宠使用。
 > 索引中 `chibiForm: "humanized"` 标记此项。
 
-![九位 AI 娘](docs/images/ai-girls.jpg)
+![九位 AI 拟人角色](docs/images/ai-girls.jpg)
 
 ### 字段说明
 
@@ -114,16 +114,16 @@
 > **收取服务器费通常被认定为商业性使用**，因此未获授权或采用 NC 协议的条目
 > 一律标记为 `commercialUse: false`，不得纳入付费集合。
 
-**当前可商用（3 条）**：Claude娘、GPT娘、Kimi娘。
+**当前可商用（3 条）**：Claude、GPT、Kimi。
 依据公开外观设定以文字描述独立绘制，不使用、不改编第三方立绘。
 
 **当前仅非商用（39 条）**：
 - 恋与制作人 / 恋与深空 / 光与夜之恋 / 原神 等 33 位游戏角色
   （著作权归叠纸 / 腾讯 / 米哈游，未获授权）
-- DeepSeek娘、Gemini娘、GLM娘、豆包娘、千问娘、Grok娘 6 位 AI 娘
-  （以 CrossPet 立绘为参考的衍生作品，CC BY-NC-SA 4.0 禁止商用）
+- DeepSeek、Gemini、GLM、千问、Grok 5 位（CrossPet 立绘衍生，CC BY-NC-SA 4.0）
+- 豆包 1 位（按官方图标自绘，但图标为字节跳动品牌资产）
 
-> 宣传时请注意：AI 娘虽为自绘，但所拟人化的产品名称与商标归各自公司所有，
+> 宣传时请注意：AI 拟人角色虽为自绘，但所拟人化的产品名称与商标归各自公司所有，
 > 请勿暗示与 Anthropic、OpenAI、DeepSeek、Google、智谱、字节跳动、
 > 月之暗面、阿里巴巴、xAI 存在官方关联。
 
@@ -164,14 +164,14 @@ python tools/rig_annotate.py assets/persona/<id>_chibi.png --out-dir assets/pers
 
 ### AI 拟人化角色
 
-`AI拟人化` 分类下的九位 AI 娘，按素材来源分两类：
+`AI拟人化` 分类下的九位 AI 拟人角色，按素材来源分两类：
 
-**一、自绘（可商用）**——Claude娘、GPT娘、Kimi娘
+**一、自绘（可商用）**——Claude、GPT、Kimi
 依据公开的角色外观描述（发色、瞳色、服饰、配饰、气质等客观特征）
 以文字描述独立绘制，不使用、不改编任何第三方立绘。
 授权：`LicenseRef-Yuban-Original`。
 
-**二、CrossPet 衍生（非商用）**——DeepSeek娘、Gemini娘、GLM娘、豆包娘、千问娘、Grok娘
+**二、CrossPet 衍生（非商用）**——DeepSeek、Gemini、GLM、千问、Grok
 以开源项目 [CrossPet](https://github.com/lokicorvus/crosspet) 的角色立绘为参考，
 经图生图改编而成，属其**衍生作品**，遵循
 **[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans)**：
@@ -180,19 +180,24 @@ python tools/rig_annotate.py assets/persona/<id>_chibi.png --out-dir assets/pers
 - **非商业性使用**：不得用于商业目的（含收取服务器费）
 - **相同方式共享**：衍生作品须以 CC BY-NC-SA 4.0 发布
 
+**三、按官方图标自绘（非商用）**——豆包
+形象参考豆包官方 App 图标（深棕妹妹头 + 红围巾）与公开设定重新绘制，
+不使用 CrossPet 立绘。授权：`LicenseRef-Yuban-Original`；
+因豆包名称与图标为字节跳动品牌资产，故不纳入付费集合。
+
 **形象创意来源**
 
-| 角色 | 形象创意来源 |
+| 角色 | 形象来源 |
 | --- | --- |
-| DeepSeek娘 | 原型「溟月」：上善无形；深蓝女仆鲸鱼娘：B 站 ZipZipPipe |
-| GPT娘 | 「御姐白龙」：B 站 ZipZipPipe |
-| GLM娘 | 黑狐狸女仆：B 站 ZipZipPipe |
-| 千问娘 | 国风千金：B 站 ZipZipPipe |
-| Kimi娘 | 月亮音乐小女仆：B 站 ZipZipPipe |
-| 豆包娘 | 抱头套的豆包娘：B 站 ZipZipPipe |
-| Grok娘 | 哥特小恶魔女王：B 站 ZipZipPipe |
-| Gemini娘 | 社区流行的 Gemini 娘设定（猫耳、异色瞳、四芒星发饰） |
-| Claude娘 | 社区流行的 Claude 娘设定（铜橙长发、橙花发饰、书） |
+| DeepSeek | 原型「溟月」：上善无形；深蓝女仆鲸鱼娘：B 站 ZipZipPipe |
+| GPT | 「御姐白龙」：B 站 ZipZipPipe |
+| GLM | 黑狐狸女仆：B 站 ZipZipPipe |
+| 千问 | 国风千金：B 站 ZipZipPipe |
+| Kimi | 月亮音乐小女仆：B 站 ZipZipPipe |
+| Grok | 哥特小恶魔女王：B 站 ZipZipPipe |
+| Gemini | 社区流行的 Gemini 拟人设定（猫耳、异色瞳、四芒星发饰） |
+| Claude | 社区流行的 Claude 拟人设定（铜橙长发、橙花发饰、书） |
+| 豆包 | 豆包官方 App 图标 + 社区设定（妹妹头、天然呆、老好人） |
 
 「Claude」「GPT」「ChatGPT」「DeepSeek」「Gemini」「GLM」「Qwen」「千问」
 「Grok」「xAI」「Kimi」「月之暗面」「豆包」「字节跳动」是各自公司的商标。
